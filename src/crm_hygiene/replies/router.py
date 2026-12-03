@@ -18,7 +18,7 @@ from crm_hygiene import slack
 from crm_hygiene.audit import AuditedCRM, finish_run, start_run
 from crm_hygiene.config import Settings, get_settings
 from crm_hygiene.crm.base import CRM
-from crm_hygiene.db import one, rows
+from crm_hygiene.db import one
 from crm_hygiene.drex import DrexClient
 from crm_hygiene.hygiene.normalize import email_domain, is_free_email, normalize_name, root_domain
 from crm_hygiene.hygiene.persona import map_title_rules
@@ -162,7 +162,8 @@ def apply_decision(
             _referral(acrm, con, sender, d, today, actions, urgent=True)
     elif d.bucket == "unsubscribe":
         set_status({"lead_status": "unsubscribed", "do_not_contact": True}, "opt-out")
-        for t in rows(con, "SELECT task_id FROM crm_tasks WHERE contact_id = ? AND status = 'open' AND NOT is_deleted", [cid]):
+        open_tasks = [t for t in acrm.list_objects("task") if t.get("contact_id") == cid and t.get("status") == "open"]
+        for t in open_tasks:
             if acrm.update("task", t["task_id"], {"status": "cancelled"}, reason="reply:unsubscribe"):
                 actions.append({"action": "cancel_task", "task_id": t["task_id"]})
 
