@@ -1,0 +1,31 @@
+flowchart LR
+    subgraph inbound["Reply webhooks"]
+        SL[Smartlead] --> WH
+        IN[Instantly] --> WH
+        GM[Gmail / generic] --> WH
+        WH["POST /webhooks/reply/{source}<br/>normalize + idempotency key"]
+    end
+
+    subgraph reply["Reply intelligence (per reply, ~0.5 s)"]
+        WH --> CAND["Code finds candidate spans<br/>dates · emails · names"]
+        CAND --> DREX1["Drex System One · one request<br/>bucket choice + pick return date<br/>+ pick referral email / name"]
+        DREX1 --> CAL["Code: calendar math<br/>return date → next business day"]
+        CAL --> ROUTE["Router: status, tasks,<br/>referred contact at same account"]
+    end
+
+    subgraph nightly["Nightly hygiene job (cron)"]
+        N1[Normalize<br/>email · E.164 · names · states] --> N2[Persona map<br/>rules → Drex for odd titles]
+        N2 --> N3[Account dedupe]
+        N3 --> N4["L2A SQL<br/>subdomains · sister TLDs · free mail"]
+        N4 --> N5["Contact dedupe<br/>blocking → rapidfuzz → Drex gray zone"]
+        N5 --> REVQ[(merge_review_queue)]
+    end
+
+    ROUTE --> AUD
+    N1 & N2 & N3 & N4 & N5 --> AUD
+    AUD["AuditedCRM<br/>write-ahead, field-level"] --> LOG[(crm_audit_log<br/>DuckDB)]
+    AUD --> CRM{{"CRM adapter<br/>DuckDB sandbox · HubSpot"}}
+    LOG --> RB["crmops rollback &lt;run_id&gt;<br/>reverse order · conflict-safe"]
+    RB --> CRM
+    ROUTE -- hot reply --> SLACK[Slack alert]
+    N5 --> DIG[Slack nightly digest]

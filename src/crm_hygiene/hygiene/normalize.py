@@ -93,18 +93,30 @@ def is_free_email(email: str | None) -> bool:
     return bool(d and d in FREE_EMAIL_DOMAINS)
 
 
+def _e164(raw: str, region: str) -> str | None:
+    try:
+        num = phonenumbers.parse(raw, region)
+    except phonenumbers.NumberParseException:
+        return None
+    if not phonenumbers.is_valid_number(num):
+        return None
+    return phonenumbers.format_number(num, phonenumbers.PhoneNumberFormat.E164)
+
+
 def normalize_phone(phone: str | None, default_region: str = "US") -> str | None:
-    """E.164 when the number parses as valid; otherwise leave the original (never invent digits)."""
+    """E.164 when the reading is unambiguous; otherwise keep the original (never invent digits).
+
+    A number without a +country code is read both in the contact's region and
+    as a US number. One valid reading -> use it. Two valid, different readings
+    (a German contact with "(415) 478-6780") -> ambiguous, leave it alone.
+    """
     p = clean_ws(phone)
     if not p:
         return None
-    try:
-        num = phonenumbers.parse(p, default_region)
-    except phonenumbers.NumberParseException:
-        return p
-    if not phonenumbers.is_valid_number(num):
-        return p
-    return phonenumbers.format_number(num, phonenumbers.PhoneNumberFormat.E164)
+    if p.startswith("+") or p.startswith("00"):
+        return _e164(p.replace("00", "+", 1) if p.startswith("00") else p, "US") or p
+    readings = {r for r in (_e164(p, default_region), _e164(p, "US")) if r}
+    return readings.pop() if len(readings) == 1 else p
 
 
 def normalize_name(name: str | None) -> str | None:

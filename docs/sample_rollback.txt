@@ -1,0 +1,15 @@
+$ crmops rollback nightly-20261203T123734-61c8e3 --dry-run
+would restore 3796 fields, would remove 0 created records, 0 already reverted, 0 conflicts
+
+$ crmops rollback nightly-20261203T123734-61c8e3
+restored 3796 fields, removed 0 created records, 0 already reverted, 0 conflicts
+rollback run: rollback-20261203T123808-651a98
+
+health score      44.3
+  live_contacts   1002
+  duplicate_rate  0.1257
+  persona_mapped  0.2525
+  has_account     0.6617
+  email_clean     0.8373
+  phone_e164      0.2096
+  state_clean     0.6327

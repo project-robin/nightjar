@@ -1,0 +1,10 @@
+{
+  "event_type": "reply_received",
+  "campaign_id": "c_7f2a",
+  "lead_email": "raj.mehta@initech.io",
+  "firstName": "Raj",
+  "lastName": "Mehta",
+  "reply_subject": "Re: Quick question",
+  "reply_text": "Sure, happy to chat. Does Tuesday at 2pm PT work? Send me an invite.",
+  "timestamp": "2026-12-03T10:05:00Z"
+}

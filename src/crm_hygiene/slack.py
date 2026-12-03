@@ -70,5 +70,8 @@ def digest_text(summary: dict[str, Any], reply_counts: dict[str, int] | None = N
     if reply_counts:
         hot = reply_counts.get("interested", 0) + reply_counts.get("meeting_requested", 0)
         parts.append(f"• Replies triaged: {sum(reply_counts.values())} ({hot} hot)")
-    parts.append(f"{summary.get('changes', 0)} field changes, all reversible: `crmops rollback {summary.get('run_id')}`")
+    if summary.get("dry_run"):
+        parts.append(f"{summary.get('changes', 0)} field changes planned; nothing was written")
+    else:
+        parts.append(f"{summary.get('changes', 0)} field changes, all reversible: `crmops rollback {summary.get('run_id')}`")
     return "\n".join(parts)

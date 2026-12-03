@@ -1,0 +1,11 @@
+{
+  "event_type": "EMAIL_REPLY",
+  "campaign_id": 18342,
+  "sl_lead_email": "tom.baker@acme.com",
+  "to_name": "Tom Baker",
+  "subject": "Automatic reply: Quick question about your pipeline",
+  "reply_message": {
+    "text": "Thanks for your email. I'm out of the office until Dec 18 with limited access to email. For anything urgent please contact Sarah Chen (sarah.chen@acme.com).",
+    "time": "2026-12-03T10:00:00Z"
+  }
+}

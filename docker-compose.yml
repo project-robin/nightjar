@@ -1,0 +1,25 @@
+# One command: `docker compose up` starts the webhook API on :8020.
+# The nightly job runs from the `nightly` service on a loop (or use cron / the systemd timer in deploy/).
+services:
+  api:
+    build: .
+    env_file: .env
+    ports:
+      - "8020:8020"
+    volumes:
+      - crm_data:/data
+
+  nightly:
+    build: .
+    env_file: .env
+    volumes:
+      - crm_data:/data
+    # Seed once if the warehouse is empty, then run hygiene every 24 h.
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        [ -f /data/crm.duckdb ] || uv run --no-dev crmops seed
+        while true; do uv run --no-dev crmops nightly --slack; sleep 86400; done
+
+volumes:
+  crm_data:

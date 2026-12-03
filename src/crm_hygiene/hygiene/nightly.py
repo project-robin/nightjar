@@ -208,6 +208,11 @@ def run_nightly(
     t0 = time.perf_counter()
     run_id = start_run(con, "nightly", crm.provider, dry_run=dry_run)
     acrm = AuditedCRM(crm, con, run_id, dry_run=dry_run)
+    if crm.provider != "local":
+        # A live CRM is snapshotted into the warehouse so the SQL (L2A, health) can read it.
+        from crm_hygiene.crm.hubspot import mirror_to_warehouse
+
+        mirror_to_warehouse(crm, con)
     before = health(con)
     stats: Counter = Counter()
     # Local sandbox: one transaction, so a crash leaves the CRM untouched. A remote
@@ -233,6 +238,10 @@ def run_nightly(
             con.rollback()
         finish_run(con, run_id, {"stats": dict(stats), "changes": acrm.change_count}, status="failed", error=repr(exc))
         raise
+    if crm.provider != "local" and not dry_run:
+        from crm_hygiene.crm.hubspot import mirror_to_warehouse
+
+        mirror_to_warehouse(crm, con)
     after = health(con)
     summary = {
         "run_id": run_id,

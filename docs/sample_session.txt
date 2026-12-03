@@ -1,0 +1,82 @@
+{"accounts": 56, "contacts": 1000, "tasks": 40, "unique_people": 820}
+health score      44.3
+  live_contacts   1000
+  duplicate_rate  0.126
+  persona_mapped  0.253
+  has_account     0.661
+  email_clean     0.837
+  phone_e164      0.208
+  state_clean     0.632
+
+3791 field changes planned; nothing was written
+
+model: drex · 16.21s
+dry run: nothing written. Review the plan with `crmops audit nightly-20261203T123717-b92761`.
+
+Nightly CRM hygiene · run nightly-20261203T123734-61c8e3
+Health score 44.3 → 97.9
+• Merged 179 duplicate contacts (0 pairs sent to review)
+• Merged 6 duplicate accounts
+• Normalized 881 contacts (1571 fields)
+• Mapped 742 personas (37 by model, 5 left unmapped)
+• Attached 227 orphaned contacts to accounts
+3796 field changes, all reversible: crmops rollback nightly-20261203T123734-61c8e3
+
+model: drex · 20.06s
+
+{
+ "decision": {
+  "bucket": "ooo",
+  "confidence": 0.9983433609399317,
+  "return_span": "Dec 18",
+  "return_date": "2026-12-18",
+  "referral_email": "sarah.chen@acme.com",
+  "referral_name": "Sarah Chen",
+  "shared_inbox": null,
+  "classifier": "drex",
+  "latency_ms": 582.4
+ },
+ "actions": [
+  {
+   "action": "create_contact",
+   "contact_id": "c_00fd2a42c3",
+   "why": "sender not in CRM"
+  },
+  {
+   "action": "update_contact",
+   "contact_id": "c_00fd2a42c3",
+   "fields": {
+    "lead_status": "ooo"
+   },
+   "why": "out of office"
+  },
+  {
+   "action": "create_task",
+   "task_id": "t_3a83a709a7",
+   "contact_id": "c_00fd2a42c3",
+   "subject": "Follow up after out-of-office",
+   "due": "2026-12-21"
+  },
+  {
+   "action": "create_referral_contact",
+   "contact_id": "c_adee6a2c20",
+   "email": "sarah.chen@acme.com",
+   "name": "Sarah Chen",
+   "account_id": "acct_co000"
+  },
+  {
+   "action": "create_task",
+   "task_id": "t_81b5a1c113",
+   "contact_id": "c_adee6a2c20",
+   "subject": "Reach out to Sarah Chen (referred by Tom Baker)",
+   "due": "2026-12-03"
+  }
+ ],
+ "run_id": "reply-20261203T123754-92415f"
+}
+
+run_id                          kind     status     dry_run  provider  started_at                  changes
+------------------------------  -------  ---------  -------  --------  --------------------------  -------
+reply-20261203T123754-92415f    reply    succeeded  False    local     2026-12-03 12:37:54.882222  6      
+nightly-20261203T123734-61c8e3  nightly  succeeded  False    local     2026-12-03 12:37:34.333456  3796   
+nightly-20261203T123717-b92761  nightly  succeeded  True     local     2026-12-03 12:37:17.660100  3791   

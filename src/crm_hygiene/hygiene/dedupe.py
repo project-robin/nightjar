@@ -138,6 +138,9 @@ def score_pair(a: dict[str, Any], b: dict[str, Any]) -> PairScore:
     # when one record is on a personal mailbox and the other on a work one.
     if name_sim >= 95 and pa and pb and pa == pb and company_sim > 0:
         score = max(score, 95.0)
+    # Same (nickname-aware) full name at the same company, with no conflicting phone.
+    elif name_sim >= 95 and company_sim == 100.0 and not (pa and pb and pa != pb):
+        score = max(score, 93.0)
     # Hard negative: two different corporate domains = two different companies.
     if company_sim == 0.0 and not (pa and pb and pa == pb):
         score = min(score, 65.0)
@@ -209,13 +212,13 @@ def find_duplicates(
     contacts: list[dict[str, Any]],
     *,
     auto_score: float = 92.0,
-    review_score: float = 80.0,
+    review_score: float = 70.0,
     drex: DrexClient | None = None,
     drex_merge_prob: float = 0.85,
 ) -> tuple[list[PairScore], list[PairScore]]:
     """Return (pairs to merge, pairs for human review)."""
     by_id = {c["contact_id"]: c for c in contacts}
-    scored = [score_pair(by_id[a], by_id[b]) for a, b in candidate_pairs(contacts)]
+    scored = [score_pair(by_id[a], by_id[b]) for a, b in sorted(candidate_pairs(contacts))]
     merges = [p for p in scored if p.score >= auto_score]
     gray = [p for p in scored if review_score <= p.score < auto_score]
     for p in merges:

@@ -236,7 +236,7 @@ Generated {res['generated_at']} · mode `{res['mode']}` · model `{res['model']}
 
 ## Reply intelligence ({r['n']} labeled replies)
 
-| Metric | Drex (System One) | Keyword rules baseline |
+| Metric | System-1 model | Keyword rules baseline |
 |---|---|---|
 | Bucket accuracy | **{r['bucket_accuracy']:.1%}** | {rb['bucket_accuracy']:.1%} |
 | OOO / follow-up date exact | {r['return_date_exact']} | {rb['return_date_exact']} |
@@ -245,9 +245,9 @@ Generated {res['generated_at']} · mode `{res['mode']}` · model `{res['model']}
 | False referrals | {r['false_referrals']} | {rb['false_referrals']} |
 | Model latency p50 / p95 | {r['latency_ms_p50']} / {r['latency_ms_p95']} ms | – |
 
-Per bucket (Drex): {', '.join(f'{k} {v}' for k, v in r['per_bucket'].items())}
+Per bucket (model): {', '.join(f'{k} {v}' for k, v in r['per_bucket'].items())}
 
-Confusions (Drex): {r['confusions'] or 'none'}
+Confusions (model): {r['confusions'] or 'none'}
 
 ### End to end (webhook payload → CRM writes → tasks)
 
