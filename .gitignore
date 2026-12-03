@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data / warehouses
+data/*.duckdb
+data/*.duckdb.wal
+data/runs/
+*.db
+
+# Tooling caches
+graft/
+.claude/settings.local.json
+brag-output/
+
+.DS_Store
