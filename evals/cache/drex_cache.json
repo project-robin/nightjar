@@ -1,0 +1,3003 @@
+{
+ "01ad7971caeb1345c8340467": {
+  "_latency_ms": 568.7,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.9984711924945703,
+    "probabilities": {
+     "interested": 0.0002434786588271976,
+     "meeting_requested": 0.00017345744122939757,
+     "not_now": 0.00045852264581375295,
+     "ooo": 0.9986895935667746,
+     "referral": 0.00015491860900035257,
+     "unclear": 0.0001352684907918405,
+     "unsubscribe": 0.00014476058756293975
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9980214928400104,
+    "probabilities": {
+     "Expect": 0.0009892535799948068,
+     "none": 0.9990107464200052
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "12/14",
+    "confidence": 0.9980656762236548,
+    "probabilities": {
+     "12/14": 0.9990328381118274,
+     "none": 0.0009671618881726108
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 252.3,
+  "model": "drex-max-v1.2",
+  "request_id": "req_952b82866bccdac3eb1fd3aaa0330333",
+  "usage": {
+   "input_tokens": 506,
+   "output_tokens": 422
+  }
+ },
+ "01ecc08a3d436deebcadd77b": {
+  "_latency_ms": 766.0,
+  "answers": {
+   "bucket": {
+    "choice": "meeting_requested",
+    "confidence": 0.9974314739836705,
+    "probabilities": {
+     "interested": 0.0016246978568609214,
+     "meeting_requested": 0.9977984062717176,
+     "not_now": 0.00022222959309244834,
+     "ooo": 7.176440141999371e-05,
+     "referral": 0.00011536763752564376,
+     "unclear": 9.412898579227674e-05,
+     "unsubscribe": 7.340525359115322e-05
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "none",
+    "confidence": 0.952095844386937,
+    "probabilities": {
+     "Thursday": 0.023952077806531514,
+     "none": 0.9760479221934685
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 185.4,
+  "model": "drex-max-v1.2",
+  "request_id": "req_0a33c12bb79e822e6bbe463075a63ebd",
+  "usage": {
+   "input_tokens": 442,
+   "output_tokens": 318
+  }
+ },
+ "039b4368eaa01fe8a075a33e": {
+  "_latency_ms": 543.6,
+  "answers": {
+   "bucket": {
+    "choice": "not_now",
+    "confidence": 0.9957557860718106,
+    "probabilities": {
+     "interested": 0.001236895738970803,
+     "meeting_requested": 0.00028455910899131254,
+     "not_now": 0.9963621023472662,
+     "ooo": 0.00021209998968798512,
+     "referral": 0.000656800138738384,
+     "unclear": 0.00030452727522219927,
+     "unsubscribe": 0.0009430154011231015
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "in a few months",
+    "confidence": 0.9914283951345175,
+    "probabilities": {
+     "in a few months": 0.9957141975672588,
+     "none": 0.004285802432741208
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 176.3,
+  "model": "drex-max-v1.2",
+  "request_id": "req_18d4a5e9206e9c9b9f9bb45f02c2e750",
+  "usage": {
+   "input_tokens": 435,
+   "output_tokens": 324
+  }
+ },
+ "03c661c3df5be2c71ec7a20c": {
+  "_latency_ms": 513.1,
+  "answers": {
+   "bucket": {
+    "choice": "referral",
+    "confidence": 0.9987985421202726,
+    "probabilities": {
+     "interested": 0.0003742156364185726,
+     "meeting_requested": 0.00017350634639073877,
+     "not_now": 0.0001322819772017446,
+     "ooo": 0.00010085252425550155,
+     "referral": 0.9989701789602337,
+     "unclear": 0.00010085252425550155,
+     "unsubscribe": 0.0001481120312442637
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "jenna@atlasdata.com",
+    "confidence": 0.9994289668693868,
+    "probabilities": {
+     "jenna@atlasdata.com": 0.9997144834346934,
+     "none": 0.00028551656530660874
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Jenna Price",
+    "confidence": 0.9754339131052904,
+    "probabilities": {
+     "Jenna": 0.01535832692802264,
+     "Jenna Price": 0.9836226087368604,
+     "none": 0.0010190643351169967
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 196.1,
+  "model": "drex-max-v1.2",
+  "request_id": "req_785d14d3051beededf4e9b4f0a720feb",
+  "usage": {
+   "input_tokens": 495,
+   "output_tokens": 457
+  }
+ },
+ "04fb354cf24a0b7c70f06c79": {
+  "_latency_ms": 488.4,
+  "answers": {
+   "bucket": {
+    "choice": "interested",
+    "confidence": 0.9875975310033375,
+    "probabilities": {
+     "interested": 0.989369312288575,
+     "meeting_requested": 0.0043558596492296025,
+     "not_now": 0.0023658753842132505,
+     "ooo": 0.0005321250274610295,
+     "referral": 0.0010250177406698376,
+     "unclear": 0.0018871804513849507,
+     "unsubscribe": 0.00046462945846627714
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9994841556388893,
+    "probabilities": {
+     "Good": 0.00018165555656131594,
+     "What": 0.0001622406841790201,
+     "none": 0.9996561037592596
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 168.6,
+  "model": "drex-max-v1.2",
+  "request_id": "req_e24fad21b75d398473c2af2c3739ad44",
+  "usage": {
+   "input_tokens": 421,
+   "output_tokens": 345
+  }
+ },
+ "0b50d8077e8877f1f1492edc": {
+  "_latency_ms": 527.2,
+  "answers": {
+   "bucket": {
+    "choice": "referral",
+    "confidence": 0.99824765634692,
+    "probabilities": {
+     "interested": 0.0005370350124195823,
+     "meeting_requested": 0.00021255466581451192,
+     "not_now": 0.00019417769183781492,
+     "ooo": 0.00014149771995503505,
+     "referral": 0.998497991154503,
+     "unclear": 0.0001620527228012264,
+     "unsubscribe": 0.0002546910326688564
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "daniel.ortiz@umbrellahealth.com",
+    "confidence": 0.9996022471072057,
+    "probabilities": {
+     "daniel.ortiz@umbrellahealth.com": 0.9998011235536028,
+     "none": 0.00019887644639714615
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Daniel Ortiz",
+    "confidence": 0.9991293627146901,
+    "probabilities": {
+     "Daniel Ortiz": 0.9994195751431268,
+     "Revenue Operations": 0.00022259065378845384,
+     "none": 0.00035783420308466905
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 150.1,
+  "model": "drex-max-v1.2",
+  "request_id": "req_0377dd0a4200c74c46c96b4d9672dbdf",
+  "usage": {
+   "input_tokens": 510,
+   "output_tokens": 462
+  }
+ },
+ "0b8da5191619738df470e2b3": {
+  "_latency_ms": 486.9,
+  "answers": {
+   "bucket": {
+    "choice": "not_now",
+    "confidence": 0.9994500480132348,
+    "probabilities": {
+     "interested": 0.00010321601817169694,
+     "meeting_requested": 0.00010321601817169694,
+     "not_now": 0.9995286125827728,
+     "ooo": 5.358331873378866e-05,
+     "referral": 4.574089534340818e-05,
+     "unclear": 4.471843415838125e-05,
+     "unsubscribe": 0.00012091273264819118
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9984567524820529,
+    "probabilities": {
+     "Reach": 0.0007716237589735388,
+     "none": 0.9992283762410265
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "Q2",
+    "confidence": 0.9995546593190876,
+    "probabilities": {
+     "Q2": 0.9997773296595438,
+     "none": 0.00022267034045616747
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 138.3,
+  "model": "drex-max-v1.2",
+  "request_id": "req_a49ee2240df2e2eb09951e2fc35519c1",
+  "usage": {
+   "input_tokens": 504,
+   "output_tokens": 417
+  }
+ },
+ "0dcfbe70e34688e0f3890978": {
+  "_latency_ms": 748.0,
+  "answers": {
+   "bucket": {
+    "choice": "interested",
+    "confidence": 0.9974359485101372,
+    "probabilities": {
+     "interested": 0.9978022415801175,
+     "meeting_requested": 0.0009232686537921192,
+     "not_now": 0.00028497043031706,
+     "ooo": 0.00016942960078166478,
+     "referral": 0.0002432623256935993,
+     "unclear": 0.0004185074832353493,
+     "unsubscribe": 0.00015831992606268173
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9986215784820307,
+    "probabilities": {
+     "What": 0.0006892107589846598,
+     "none": 0.9993107892410154
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 245.5,
+  "model": "drex-max-v1.2",
+  "request_id": "req_e9950af7db8fb1c55d67a8301cf6813c",
+  "usage": {
+   "input_tokens": 419,
+   "output_tokens": 318
+  }
+ },
+ "1b2286475a648923b7604006": {
+  "_latency_ms": 513.7,
+  "answers": {
+   "bucket": {
+    "choice": "meeting_requested",
+    "confidence": 0.9987635638164112,
+    "probabilities": {
+     "interested": 0.0005495569864024211,
+     "meeting_requested": 0.9989401975569239,
+     "not_now": 0.00016212448797760186,
+     "ooo": 6.867048895110614e-05,
+     "referral": 0.00010315525797991892,
+     "unclear": 9.213029145490446e-05,
+     "unsubscribe": 8.416493031013319e-05
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9991026796195197,
+    "probabilities": {
+     "Here": 0.0004486601902401376,
+     "none": 0.9995513398097599
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "none",
+    "confidence": 0.8587507840432578,
+    "probabilities": {
+     "next week": 0.07062460797837114,
+     "none": 0.9293753920216289
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 169.6,
+  "model": "drex-max-v1.2",
+  "request_id": "req_e6883032eedb7e441a5b5aa0b65c931f",
+  "usage": {
+   "input_tokens": 506,
+   "output_tokens": 412
+  }
+ },
+ "26367e525d3ddf635f9e35c0": {
+  "_latency_ms": 522.8,
+  "answers": {
+   "bucket": {
+    "choice": "not_now",
+    "confidence": 0.990227456221952,
+    "probabilities": {
+     "interested": 0.0017674538874153769,
+     "meeting_requested": 0.004999990805954872,
+     "not_now": 0.9916235339045303,
+     "ooo": 0.000509760493230899,
+     "referral": 0.00033934759129282133,
+     "unclear": 0.00037995665878784815,
+     "unsubscribe": 0.00037995665878784815
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9984912217390631,
+    "probabilities": {
+     "Timing": 0.0007543891304684174,
+     "none": 0.9992456108695316
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "in March",
+    "confidence": 0.998108872782485,
+    "probabilities": {
+     "in March": 0.9990544363912425,
+     "none": 0.0009455636087575519
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 205.6,
+  "model": "drex-max-v1.2",
+  "request_id": "req_21025260ef0c92a8a61bd84abc3a5c63",
+  "usage": {
+   "input_tokens": 495,
+   "output_tokens": 412
+  }
+ },
+ "28f9be11c8b24d57e80e5fc6": {
+  "_latency_ms": 504.5,
+  "answers": {
+   "bucket": {
+    "choice": "referral",
+    "confidence": 0.9907550565465519,
+    "probabilities": {
+     "interested": 0.005233633130741383,
+     "meeting_requested": 0.000668926953697446,
+     "not_now": 0.00043535111544482574,
+     "ooo": 0.0003716333742798397,
+     "referral": 0.9920757627541874,
+     "unclear": 0.0008974512111880744,
+     "unsubscribe": 0.00031724146046105395
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "megan.hill@mosaiccloud.com",
+    "confidence": 0.999501379489848,
+    "probabilities": {
+     "megan.hill@mosaiccloud.com": 0.999750689744924,
+     "none": 0.00024931025507601823
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Megan Hill",
+    "confidence": 0.9974636299882316,
+    "probabilities": {
+     "Megan Hill": 0.9987318149941158,
+     "none": 0.0012681850058842254
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 187.6,
+  "model": "drex-max-v1.2",
+  "request_id": "req_51475e0eadaf9549a090b15b3288ad42",
+  "usage": {
+   "input_tokens": 488,
+   "output_tokens": 431
+  }
+ },
+ "2d8c3cd520736604bcbfd35d": {
+  "_latency_ms": 503.3,
+  "answers": {
+   "bucket": {
+    "choice": "interested",
+    "confidence": 0.9987893394988553,
+    "probabilities": {
+     "interested": 0.9989622909990188,
+     "meeting_requested": 0.000490832146031188,
+     "not_now": 0.0001696267238111484,
+     "ooo": 7.864789800946056e-05,
+     "referral": 0.0001079287201474649,
+     "unclear": 0.0001155023217915727,
+     "unsubscribe": 7.517119119040233e-05
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 181.8,
+  "model": "drex-max-v1.2",
+  "request_id": "req_4f0da7d67962bbea7b4ce3d45eecfa85",
+  "usage": {
+   "input_tokens": 367,
+   "output_tokens": 224
+  }
+ },
+ "30ced1ac09b0eaa95469a081": {
+  "_latency_ms": 450.8,
+  "answers": {
+   "bucket": {
+    "choice": "unsubscribe",
+    "confidence": 0.9987328559872701,
+    "probabilities": {
+     "interested": 0.00023276771940090814,
+     "meeting_requested": 0.00017746326785980944,
+     "not_now": 0.00021264319204474465,
+     "ooo": 0.00013227465287229799,
+     "referral": 0.00013227465287229799,
+     "unclear": 0.00019869995443266706,
+     "unsubscribe": 0.9989138765605172
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 131.7,
+  "model": "drex-max-v1.2",
+  "request_id": "req_0057e89d4cbcbe7c7fc103c4d96f3f45",
+  "usage": {
+   "input_tokens": 366,
+   "output_tokens": 231
+  }
+ },
+ "3638605376f4ce6a2848ca93": {
+  "_latency_ms": 549.5,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.996077910737796,
+    "probabilities": {
+     "interested": 0.00019381583570616214,
+     "meeting_requested": 0.00014776628951849817,
+     "not_now": 0.0002485338551593324,
+     "ooo": 0.9966382092038252,
+     "referral": 0.002550494629805622,
+     "unclear": 0.00010061709885078409,
+     "unsubscribe": 0.00012056308713437599
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "ben.adler@hooli.com",
+    "confidence": 0.9994025641456847,
+    "probabilities": {
+     "ben.adler@hooli.com": 0.9997012820728424,
+     "none": 0.0002987179271576428
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Ben Adler",
+    "confidence": 0.9980134240450248,
+    "probabilities": {
+     "Ben Adler": 0.9986756160300166,
+     "During": 0.00035756784639710625,
+     "none": 0.0009668161235862488
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "January 5th, 2027",
+    "confidence": 0.9991985448913263,
+    "probabilities": {
+     "January 5th, 2027": 0.9995992724456632,
+     "none": 0.00040072755433682365
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 193.7,
+  "model": "drex-max-v1.2",
+  "request_id": "req_f992bdd641db5086b6727a9f8ed06be9",
+  "usage": {
+   "input_tokens": 600,
+   "output_tokens": 567
+  }
+ },
+ "37647123e16fa7b10f3fd467": {
+  "_latency_ms": 700.9,
+  "answers": {
+   "bucket": {
+    "choice": "not_now",
+    "confidence": 0.9951624585411739,
+    "probabilities": {
+     "interested": 0.0006868263299094568,
+     "meeting_requested": 0.0004893045366834204,
+     "not_now": 0.9958535358924347,
+     "ooo": 0.00031133082346370685,
+     "referral": 0.00043700865618727955,
+     "unclear": 0.0004470003782626692,
+     "unsubscribe": 0.0017749933830587224
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 149.4,
+  "model": "drex-max-v1.2",
+  "request_id": "req_1b0f0adaaa493e71b0c9c307f0621dac",
+  "usage": {
+   "input_tokens": 365,
+   "output_tokens": 228
+  }
+ },
+ "3acedf6d815216a72574718d": {
+  "_latency_ms": 502.8,
+  "answers": {
+   "q0": {
+    "confidence": 0.998337257091,
+    "noul": 0.0016627429090513574,
+    "type": "noul"
+   },
+   "q1": {
+    "confidence": 0.990162952959,
+    "noul": 0.009837047041179799,
+    "type": "noul"
+   },
+   "q2": {
+    "confidence": 0.997329691247,
+    "noul": 0.0026703087525308416,
+    "type": "noul"
+   },
+   "q3": {
+    "confidence": 0.995094659261,
+    "noul": 0.004905340738839798,
+    "type": "noul"
+   },
+   "q4": {
+    "confidence": 0.993858031974,
+    "noul": 0.006141968025699496,
+    "type": "noul"
+   }
+  },
+  "evaluation_time_ms": 116.1,
+  "model": "drex-max-v1.2",
+  "request_id": "req_c6364eb4320f4474dfede0f6a713f8a2",
+  "usage": {
+   "input_tokens": 1184,
+   "output_tokens": 187
+  }
+ },
+ "42103c64d8e19f5936b03c0d": {
+  "_latency_ms": 472.8,
+  "answers": {
+   "bucket": {
+    "choice": "not_now",
+    "confidence": 0.9990133797474555,
+    "probabilities": {
+     "interested": 0.00041907498802774194,
+     "meeting_requested": 0.0001448280958302705,
+     "not_now": 0.999154325497819,
+     "ooo": 8.610766930335149e-05,
+     "referral": 5.604062950217304e-05,
+     "unclear": 5.732191108123982e-05,
+     "unsubscribe": 8.230120843623058e-05
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "mid-June",
+    "confidence": 0.9986215777840202,
+    "probabilities": {
+     "mid-June": 0.9993107888920101,
+     "none": 0.0006892111079899411
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 148.7,
+  "model": "drex-max-v1.2",
+  "request_id": "req_3b9767e53147865c4f676d9dd761f5f0",
+  "usage": {
+   "input_tokens": 444,
+   "output_tokens": 322
+  }
+ },
+ "4998724fca6adb76ae46c1e5": {
+  "_latency_ms": 517.9,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.998462724827296,
+    "probabilities": {
+     "interested": 0.00036574566022009295,
+     "meeting_requested": 0.00013836032517541063,
+     "not_now": 0.0004284539384454043,
+     "ooo": 0.9986823355662537,
+     "referral": 0.0001235726104839368,
+     "unclear": 0.00013224399503924893,
+     "unsubscribe": 0.00012928790438211643
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "the 15th of December",
+    "confidence": 0.9978828054453321,
+    "probabilities": {
+     "none": 0.0010585972773339185,
+     "the 15th of December": 0.9989414027226661
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 176.4,
+  "model": "drex-max-v1.2",
+  "request_id": "req_4cc706bf45f3fad6981fd1eac3762f4f",
+  "usage": {
+   "input_tokens": 451,
+   "output_tokens": 332
+  }
+ },
+ "4c3bb91ddbc79c1114b9dc7c": {
+  "_latency_ms": 484.1,
+  "answers": {
+   "bucket": {
+    "choice": "meeting_requested",
+    "confidence": 0.9967549782310672,
+    "probabilities": {
+     "interested": 0.0011309281053976574,
+     "meeting_requested": 0.9972185527694861,
+     "not_now": 0.000357046150311604,
+     "ooo": 0.0001693306308230547,
+     "referral": 0.00043760790589506275,
+     "unclear": 0.0005011783514484075,
+     "unsubscribe": 0.00018535608663803905
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9993243606690897,
+    "probabilities": {
+     "Thu": 0.0002728500129022185,
+     "Wed": 0.0001775762077046508,
+     "none": 0.9995495737793931
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 168.5,
+  "model": "drex-max-v1.2",
+  "request_id": "req_657a266104fdef9c077a898a5a3d8a23",
+  "usage": {
+   "input_tokens": 422,
+   "output_tokens": 346
+  }
+ },
+ "51ba73b39b4a4643737e3055": {
+  "_latency_ms": 653.2,
+  "answers": {
+   "q0": {
+    "confidence": 0.997868831617,
+    "noul": 0.0021311683829915887,
+    "type": "noul"
+   },
+   "q1": {
+    "confidence": 0.841959009054,
+    "noul": 0.1580409909462338,
+    "type": "noul"
+   },
+   "q2": {
+    "confidence": 0.6832220946782203,
+    "noul": 0.6832220946782203,
+    "type": "noul"
+   },
+   "q3": {
+    "confidence": 0.99919271724,
+    "noul": 0.0008072827598112409,
+    "type": "noul"
+   },
+   "q4": {
+    "confidence": 0.998673239364,
+    "noul": 0.0013267606359303045,
+    "type": "noul"
+   },
+   "q5": {
+    "confidence": 0.9475303641233126,
+    "noul": 0.9475303641233126,
+    "type": "noul"
+   },
+   "q6": {
+    "confidence": 0.998731814994,
+    "noul": 0.0012681850058842254,
+    "type": "noul"
+   },
+   "q7": {
+    "confidence": 0.99720653326,
+    "noul": 0.002793466739943377,
+    "type": "noul"
+   },
+   "q8": {
+    "confidence": 0.998180181663,
+    "noul": 0.001819818336566915,
+    "type": "noul"
+   },
+   "q9": {
+    "confidence": 0.997962851969,
+    "noul": 0.002037148031201315,
+    "type": "noul"
+   }
+  },
+  "evaluation_time_ms": 224.2,
+  "model": "drex-max-v1.2",
+  "request_id": "req_96353c554dc1db96d0af8b4eae695403",
+  "usage": {
+   "input_tokens": 2239,
+   "output_tokens": 368
+  }
+ },
+ "584b786b8a584ee6e21ec9d5": {
+  "_latency_ms": 561.7,
+  "answers": {
+   "bucket": {
+    "choice": "interested",
+    "confidence": 0.9548947141301529,
+    "probabilities": {
+     "interested": 0.961338326397274,
+     "meeting_requested": 0.002405168367790448,
+     "not_now": 0.007281490009347443,
+     "ooo": 0.0010187486661015388,
+     "referral": 0.0024601597087532145,
+     "unclear": 0.02254825190400015,
+     "unsubscribe": 0.002947854946733217
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9981524678104192,
+    "probabilities": {
+     "Dedupely": 0.0006436692471291089,
+     "How": 0.0005880188792579338,
+     "none": 0.9987683118736129
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 179.4,
+  "model": "drex-max-v1.2",
+  "request_id": "req_341b5c53a4dd905dc9a61a065bc82099",
+  "usage": {
+   "input_tokens": 418,
+   "output_tokens": 341
+  }
+ },
+ "5b49f9c8512363362251d566": {
+  "_latency_ms": 430.3,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.9965024715152767,
+    "probabilities": {
+     "interested": 0.001056542210842111,
+     "meeting_requested": 0.00025430922590849756,
+     "not_now": 0.0010806987406576092,
+     "ooo": 0.9970021184416659,
+     "referral": 0.0002271290989853285,
+     "unclear": 0.0001938866001984237,
+     "unsubscribe": 0.00018531568174212396
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "after the holidays",
+    "confidence": 0.9671665252436278,
+    "probabilities": {
+     "after the holidays": 0.9781110168290853,
+     "new year": 0.015272261389960164,
+     "none": 0.006616721780954503
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 116.7,
+  "model": "drex-max-v1.2",
+  "request_id": "req_04788f2a16f6f9da7b7524bc6c1fe536",
+  "usage": {
+   "input_tokens": 432,
+   "output_tokens": 347
+  }
+ },
+ "61aa072e6e22a036a883ee5a": {
+  "_latency_ms": 505.8,
+  "answers": {
+   "bucket": {
+    "choice": "referral",
+    "confidence": 0.9989246536513179,
+    "probabilities": {
+     "interested": 0.00036589067923717227,
+     "meeting_requested": 0.00018570176340330937,
+     "not_now": 0.00010794125418511725,
+     "ooo": 7.349941012171574e-05,
+     "referral": 0.9990782745582725,
+     "unclear": 9.860891449097663e-05,
+     "unsubscribe": 9.008342028922204e-05
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "rachel.torres@pioneerai.com",
+    "confidence": 0.9993606542004168,
+    "probabilities": {
+     "none": 0.0003196728997915752,
+     "rachel.torres@pioneerai.com": 0.9996803271002084
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Rachel Torres",
+    "confidence": 0.9181540415191074,
+    "probabilities": {
+     "Rachel": 0.05235368907152444,
+     "Rachel Torres": 0.945436027679405,
+     "none": 0.002210283249070532
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 151.4,
+  "model": "drex-max-v1.2",
+  "request_id": "req_7dc77096b5d784516a0c9b9bac9eb040",
+  "usage": {
+   "input_tokens": 517,
+   "output_tokens": 457
+  }
+ },
+ "695e1e329870715841ba8ea0": {
+  "_latency_ms": 855.2,
+  "answers": {
+   "q0": {
+    "confidence": 0.974967835194,
+    "noul": 0.025032164806325728,
+    "type": "noul"
+   },
+   "q1": {
+    "confidence": 0.997962851039,
+    "noul": 0.002037148960626665,
+    "type": "noul"
+   },
+   "q2": {
+    "confidence": 0.997820211444,
+    "noul": 0.0021797885563835735,
+    "type": "noul"
+   },
+   "q3": {
+    "confidence": 0.9974474324008205,
+    "noul": 0.9974474324008205,
+    "type": "noul"
+   },
+   "q4": {
+    "confidence": 0.997447434723,
+    "noul": 0.002552565276816433,
+    "type": "noul"
+   },
+   "q5": {
+    "confidence": 0.9977704830519005,
+    "noul": 0.9977704830519005,
+    "type": "noul"
+   },
+   "q6": {
+    "confidence": 0.997820211444,
+    "noul": 0.0021797885563835735,
+    "type": "noul"
+   },
+   "q7": {
+    "confidence": 0.997077710905,
+    "noul": 0.002922289095240005,
+    "type": "noul"
+   },
+   "q8": {
+    "confidence": 0.99837436349,
+    "noul": 0.001625636509589113,
+    "type": "noul"
+   },
+   "q9": {
+    "confidence": 0.996802029714,
+    "noul": 0.0031979702855224395,
+    "type": "noul"
+   }
+  },
+  "evaluation_time_ms": 201.2,
+  "model": "drex-max-v1.2",
+  "request_id": "req_4bc28dd4fec626d44b4028d9d5f80e12",
+  "usage": {
+   "input_tokens": 2269,
+   "output_tokens": 369
+  }
+ },
+ "6cec6068f68e433f83116d9a": {
+  "_latency_ms": 463.3,
+  "answers": {
+   "bucket": {
+    "choice": "not_now",
+    "confidence": 0.999319525461858,
+    "probabilities": {
+     "interested": 0.0001416279134520582,
+     "meeting_requested": 8.048264121499034e-05,
+     "not_now": 0.9994167361101641,
+     "ooo": 9.217424546119875e-05,
+     "referral": 6.870324527229474e-05,
+     "unclear": 5.8647930983239274e-05,
+     "unsubscribe": 0.0001416279134520582
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9990177988828952,
+    "probabilities": {
+     "Check": 0.000491100558552373,
+     "none": 0.9995088994414476
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "next quarter",
+    "confidence": 0.9993889084510654,
+    "probabilities": {
+     "next quarter": 0.9996944542255327,
+     "none": 0.0003055457744672617
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 140.6,
+  "model": "drex-max-v1.2",
+  "request_id": "req_36ea26087433b203233070a13b4926f4",
+  "usage": {
+   "input_tokens": 492,
+   "output_tokens": 412
+  }
+ },
+ "6deddbf4de1f673033f24dff": {
+  "_latency_ms": 617.4,
+  "answers": {
+   "bucket": {
+    "choice": "unsubscribe",
+    "confidence": 0.9965754298779019,
+    "probabilities": {
+     "interested": 0.0005870158106523827,
+     "meeting_requested": 0.00035699103563597754,
+     "not_now": 0.0006425712912914535,
+     "ooo": 0.00031170943879290616,
+     "referral": 0.00040885021381837,
+     "unclear": 0.0006282080287499982,
+     "unsubscribe": 0.9970646541810589
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 290.4,
+  "model": "drex-max-v1.2",
+  "request_id": "req_2d23edc7ac1a9a8e8fc8c6ce86bfa41e",
+  "usage": {
+   "input_tokens": 346,
+   "output_tokens": 225
+  }
+ },
+ "7aa4d765bbfea318147258a3": {
+  "_latency_ms": 444.2,
+  "answers": {
+   "bucket": {
+    "choice": "unclear",
+    "confidence": 0.7793667150129735,
+    "probabilities": {
+     "interested": 0.12702690508543416,
+     "meeting_requested": 0.031274383117248644,
+     "not_now": 0.010566516217071897,
+     "ooo": 0.0039972790050301354,
+     "referral": 0.0046826230134799736,
+     "unclear": 0.810885755725406,
+     "unsubscribe": 0.011566537836329237
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 114.3,
+  "model": "drex-max-v1.2",
+  "request_id": "req_e1a9bd150f3edc83c70528483bf8b507",
+  "usage": {
+   "input_tokens": 340,
+   "output_tokens": 220
+  }
+ },
+ "7cae980d8ab977bce6846a5c": {
+  "_latency_ms": 639.5,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.9987651915576925,
+    "probabilities": {
+     "interested": 0.0003496681138956422,
+     "meeting_requested": 0.0001264308365972242,
+     "not_now": 0.0002224842011391333,
+     "ooo": 0.9989415927637364,
+     "referral": 0.00012084172248669062,
+     "unclear": 0.00011814063965818593,
+     "unsubscribe": 0.00012084172248669062
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "Monday",
+    "confidence": 0.998590083961131,
+    "probabilities": {
+     "Monday": 0.9992950419805655,
+     "none": 0.0007049580194345328
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 330.7,
+  "model": "drex-max-v1.2",
+  "request_id": "req_67a02e965e2c66576d85ac0520cca9bf",
+  "usage": {
+   "input_tokens": 434,
+   "output_tokens": 319
+  }
+ },
+ "7f0e9312879cac8aefba0f77": {
+  "_latency_ms": 527.0,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.9985216883575314,
+    "probabilities": {
+     "interested": 0.00026057541537798096,
+     "meeting_requested": 0.00018988186118260744,
+     "not_now": 0.00022752338802531095,
+     "ooo": 0.9987328757350269,
+     "referral": 0.00036576399395961705,
+     "unclear": 0.00011547567681458231,
+     "unsubscribe": 0.0001079039296130372
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "support@vertexrobotics.com",
+    "confidence": 0.9980656762236548,
+    "probabilities": {
+     "none": 0.0009671618881726108,
+     "support@vertexrobotics.com": 0.9990328381118274
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9648637865746141,
+    "probabilities": {
+     "Support": 0.017568106712692974,
+     "none": 0.9824318932873071
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "Monday, Dec 14",
+    "confidence": 0.9984882731972187,
+    "probabilities": {
+     "Friday, Dec 4": 0.000334227673771683,
+     "Monday, Dec 14": 0.9989921821314792,
+     "none": 0.0006735901947490492
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 176.3,
+  "model": "drex-max-v1.2",
+  "request_id": "req_63397a3c77c888d60ed8284344072a3b",
+  "usage": {
+   "input_tokens": 597,
+   "output_tokens": 556
+  }
+ },
+ "83a7af372ba20b3d88c8656a": {
+  "_latency_ms": 686.7,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.9983433609399317,
+    "probabilities": {
+     "interested": 0.0002664924660367333,
+     "meeting_requested": 8.041526230922275e-05,
+     "not_now": 0.0001856091486291866,
+     "ooo": 0.9985800236627986,
+     "referral": 0.0007205604665436088,
+     "unclear": 7.686050574612755e-05,
+     "unsubscribe": 9.003848793644934e-05
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "sarah.chen@acme.com",
+    "confidence": 0.9981511055572247,
+    "probabilities": {
+     "none": 0.0009244472213876495,
+     "sarah.chen@acme.com": 0.9990755527786124
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Sarah Chen",
+    "confidence": 0.9958327399906495,
+    "probabilities": {
+     "Sarah Chen": 0.9979163699953247,
+     "none": 0.0020836300046752367
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "Dec 18",
+    "confidence": 0.997882806608253,
+    "probabilities": {
+     "Dec 18": 0.9989414033041265,
+     "none": 0.00105859669587347
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 150.1,
+  "model": "drex-max-v1.2",
+  "request_id": "req_1de1b55fc0c73a297d580254091ed542",
+  "usage": {
+   "input_tokens": 587,
+   "output_tokens": 522
+  }
+ },
+ "85061ed9aa272c72c8ef53de": {
+  "_latency_ms": 907.9,
+  "answers": {
+   "p0": {
+    "choice": "executive",
+    "confidence": 0.9394750530318423,
+    "probabilities": {
+     "customer_success": 0.00109565257337349,
+     "engineering": 0.006246654277513813,
+     "executive": 0.9445187986125221,
+     "finance": 0.0019280542498320656,
+     "it_security": 0.0014699580986777161,
+     "marketing": 0.004450201960244343,
+     "none": 0.03040165248772953,
+     "other": 0.0014699580986777161,
+     "people": 0.0011463274641542599,
+     "product": 0.0027682466724089673,
+     "revops": 0.001404977394748854,
+     "sales": 0.003099518110117179
+    },
+    "type": "choice"
+   },
+   "p1": {
+    "choice": "marketing",
+    "confidence": 0.7854644925298443,
+    "probabilities": {
+     "customer_success": 0.006660644346923848,
+     "engineering": 0.02585754511032546,
+     "executive": 0.06387066015763775,
+     "finance": 0.005194213176032642,
+     "it_security": 0.004745134092812137,
+     "marketing": 0.8033424514856906,
+     "none": 0.03884263660351225,
+     "other": 0.00729101048928812,
+     "people": 0.006660644346923848,
+     "product": 0.015725141193448186,
+     "revops": 0.006084777803956996,
+     "sales": 0.015725141193448186
+    },
+    "type": "choice"
+   },
+   "p2": {
+    "choice": "executive",
+    "confidence": 0.4569582304331047,
+    "probabilities": {
+     "customer_success": 0.0027719201763368845,
+     "engineering": 0.007003461307527022,
+     "executive": 0.5022117112303459,
+     "finance": 0.004662204265715828,
+     "it_security": 0.004557990662184148,
+     "marketing": 0.009830609380540183,
+     "none": 0.43851001928765876,
+     "other": 0.010760982976876875,
+     "people": 0.0037188857507047257,
+     "product": 0.006846914358003627,
+     "revops": 0.004356500877273074,
+     "sales": 0.004768799726833019
+    },
+    "type": "choice"
+   },
+   "p3": {
+    "choice": "sales",
+    "confidence": 0.986379774095988,
+    "probabilities": {
+     "customer_success": 0.0005311275855904148,
+     "engineering": 0.0010002273452852674,
+     "executive": 0.0016823234169087535,
+     "finance": 0.0006082834070067288,
+     "it_security": 0.00033794184238523413,
+     "marketing": 0.003796226345041973,
+     "none": 0.0019267103617434992,
+     "other": 0.00042366286237207094,
+     "people": 0.00030182320519986405,
+     "product": 0.0012259126354766216,
+     "revops": 0.0006509680716673108,
+     "sales": 0.9875147929213223
+    },
+    "type": "choice"
+   },
+   "p4": {
+    "choice": "engineering",
+    "confidence": 0.9769212589964281,
+    "probabilities": {
+     "customer_success": 0.0009264362384300099,
+     "engineering": 0.9788444874133925,
+     "executive": 0.002868851948745124,
+     "finance": 0.0011879873049810263,
+     "it_security": 0.0006029430223639595,
+     "marketing": 0.004408056953976372,
+     "none": 0.003936933448415392,
+     "other": 0.000865688975807002,
+     "people": 0.00048094744556072646,
+     "product": 0.002504960927009456,
+     "revops": 0.0011354713043014706,
+     "sales": 0.002237235017016955
+    },
+    "type": "choice"
+   },
+   "p5": {
+    "choice": "product",
+    "confidence": 0.9758396634288277,
+    "probabilities": {
+     "customer_success": 0.00099044121038524,
+     "engineering": 0.002865943431444088,
+     "executive": 0.004930559670024804,
+     "finance": 0.0009683015767528317,
+     "it_security": 0.000674411671470167,
+     "marketing": 0.004403589870009712,
+     "none": 0.0019514803335181777,
+     "other": 0.0012416726989697361,
+     "people": 0.0006445986963291208,
+     "product": 0.9778530248097587,
+     "revops": 0.0010841763851610231,
+     "sales": 0.0023917996461764704
+    },
+    "type": "choice"
+   },
+   "p6": {
+    "choice": "people",
+    "confidence": 0.75333836226136,
+    "probabilities": {
+     "customer_success": 0.0043691110605000435,
+     "engineering": 0.024909659048600326,
+     "executive": 0.023808502403712486,
+     "finance": 0.007023733244558304,
+     "it_security": 0.004469005646477653,
+     "marketing": 0.035764595674246474,
+     "none": 0.08834205897406304,
+     "other": 0.0098590659928668,
+     "people": 0.77389349873958,
+     "product": 0.011291273338525273,
+     "revops": 0.005477362986088888,
+     "sales": 0.010792132890780726
+    },
+    "type": "choice"
+   },
+   "p7": {
+    "choice": "finance",
+    "confidence": 0.9723799481309485,
+    "probabilities": {
+     "customer_success": 0.000842738608415171,
+     "engineering": 0.002278654843811061,
+     "executive": 0.008846054814818267,
+     "finance": 0.9746816191200361,
+     "it_security": 0.000842738608415171,
+     "marketing": 0.0019896258667226824,
+     "none": 0.0037468928038910834,
+     "other": 0.0012376462151170405,
+     "people": 0.0009651616015459512,
+     "product": 0.0016604608446538175,
+     "revops": 0.001209981394360012,
+     "sales": 0.0016984252782136125
+    },
+    "type": "choice"
+   },
+   "p8": {
+    "choice": "none",
+    "confidence": 0.9989970890221032,
+    "probabilities": {
+     "customer_success": 4.7834981744872114e-05,
+     "engineering": 6.564407623602542e-05,
+     "executive": 0.00013229673129200062,
+     "finance": 9.860914514688303e-05,
+     "it_security": 6.274222024616175e-05,
+     "marketing": 8.229514371895785e-05,
+     "none": 0.9990806649369279,
+     "other": 0.00011815709186404243,
+     "people": 4.89286965556184e-05,
+     "product": 0.00010794150784027176,
+     "revops": 6.274222024616175e-05,
+     "sales": 9.214324818105266e-05
+    },
+    "type": "choice"
+   },
+   "p9": {
+    "choice": "marketing",
+    "confidence": 0.8628074645803226,
+    "probabilities": {
+     "customer_success": 0.0020905682265442613,
+     "engineering": 0.009294852783204643,
+     "executive": 0.07960468675223309,
+     "finance": 0.0028688929099062567,
+     "it_security": 0.0025049979322100614,
+     "marketing": 0.8742401758652958,
+     "none": 0.011392088813842956,
+     "other": 0.00280476506305199,
+     "people": 0.002449003325547618,
+     "product": 0.006329058784448212,
+     "revops": 0.0027420707544967343,
+     "sales": 0.0036788387892184374
+    },
+    "type": "choice"
+   },
+   "s0": {
+    "choice": "c_level",
+    "confidence": 0.9182015053803283,
+    "probabilities": {
+     "c_level": 0.9345612043042627,
+     "director": 0.007406062536201265,
+     "ic": 0.011125221051860482,
+     "manager": 0.012456556001617786,
+     "vp": 0.03445095610605779
+    },
+    "type": "choice"
+   },
+   "s1": {
+    "choice": "ic",
+    "confidence": 0.553239125025418,
+    "probabilities": {
+     "c_level": 0.04883148166847036,
+     "director": 0.07335355905202612,
+     "ic": 0.6425913000203345,
+     "manager": 0.1512141829401783,
+     "vp": 0.08400947631899072
+    },
+    "type": "choice"
+   },
+   "s2": {
+    "choice": "c_level",
+    "confidence": 0.46886981338916756,
+    "probabilities": {
+     "c_level": 0.5750958507113341,
+     "director": 0.01411278537783355,
+     "ic": 0.3659176564070773,
+     "manager": 0.030438251473246736,
+     "vp": 0.014435456030508397
+    },
+    "type": "choice"
+   },
+   "s3": {
+    "choice": "ic",
+    "confidence": 0.8423408798302775,
+    "probabilities": {
+     "c_level": 0.03221378126899735,
+     "director": 0.024559956226944596,
+     "ic": 0.873872703864222,
+     "manager": 0.05062892698220109,
+     "vp": 0.01872463165763491
+    },
+    "type": "choice"
+   },
+   "s4": {
+    "choice": "ic",
+    "confidence": 0.7747689465828611,
+    "probabilities": {
+     "c_level": 0.012800623637481962,
+     "director": 0.049693796575747934,
+     "ic": 0.819815157266289,
+     "manager": 0.09358409709519835,
+     "vp": 0.024106325425282803
+    },
+    "type": "choice"
+   },
+   "s5": {
+    "choice": "manager",
+    "confidence": 0.23190251486657085,
+    "probabilities": {
+     "c_level": 0.06610843841004412,
+     "director": 0.14258176622364002,
+     "ic": 0.3366217983544157,
+     "manager": 0.3855220118932567,
+     "vp": 0.06916598511864344
+    },
+    "type": "choice"
+   },
+   "s6": {
+    "choice": "manager",
+    "confidence": 0.13731261510681186,
+    "probabilities": {
+     "c_level": 0.10005965679795062,
+     "director": 0.07291369031498297,
+     "ic": 0.25858828040080845,
+     "manager": 0.3098500920854495,
+     "vp": 0.25858828040080845
+    },
+    "type": "choice"
+   },
+   "s7": {
+    "choice": "ic",
+    "confidence": 0.2427779319509967,
+    "probabilities": {
+     "c_level": 0.2624339637302285,
+     "director": 0.04500156197707398,
+     "ic": 0.3942223455607974,
+     "manager": 0.15254270563188457,
+     "vp": 0.1457994231000156
+    },
+    "type": "choice"
+   },
+   "s8": {
+    "choice": "ic",
+    "confidence": 0.7285117897120885,
+    "probabilities": {
+     "c_level": 0.11720784538025932,
+     "director": 0.028856906537518115,
+     "ic": 0.7828094317696709,
+     "manager": 0.04535308481094291,
+     "vp": 0.02577273150160874
+    },
+    "type": "choice"
+   },
+   "s9": {
+    "choice": "c_level",
+    "confidence": 0.6446652148688536,
+    "probabilities": {
+     "c_level": 0.7157321718950829,
+     "director": 0.030217005559032898,
+     "ic": 0.08943513219018738,
+     "manager": 0.03620713650859613,
+     "vp": 0.12840855384710076
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 234.8,
+  "model": "drex-max-v1.2",
+  "request_id": "req_0dec41d424a9ac5c70cbef0b5bdbe92f",
+  "usage": {
+   "input_tokens": 4001,
+   "output_tokens": 5131
+  }
+ },
+ "8514dae1a9e73ddc20e25ac4": {
+  "_latency_ms": 552.6,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.9895488652590548,
+    "probabilities": {
+     "interested": 0.0009594255105767872,
+     "meeting_requested": 0.00023093339073674982,
+     "not_now": 0.0005094617881356779,
+     "ooo": 0.9910418845077613,
+     "referral": 0.006857479824081018,
+     "unclear": 0.00018009019291539253,
+     "unsubscribe": 0.0002207247857930686
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "kavya.reddy@lynxhealth.com",
+    "confidence": 0.9994542030447311,
+    "probabilities": {
+     "kavya.reddy@lynxhealth.com": 0.9997271015223655,
+     "none": 0.00027289847763450724
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Kavya Reddy",
+    "confidence": 0.9989489120301811,
+    "probabilities": {
+     "Kavya Reddy": 0.9994744560150906,
+     "none": 0.0005255439849094876
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "next week",
+    "confidence": 0.9994664000429545,
+    "probabilities": {
+     "next week": 0.9997332000214773,
+     "none": 0.0002667999785227341
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 240,
+  "model": "drex-max-v1.2",
+  "request_id": "req_a15c0995427fbfc71ed0dd914cfcab04",
+  "usage": {
+   "input_tokens": 590,
+   "output_tokens": 533
+  }
+ },
+ "85469bb96efde9f5316b93a4": {
+  "_latency_ms": 611.2,
+  "answers": {
+   "bucket": {
+    "choice": "unsubscribe",
+    "confidence": 0.9866568828930712,
+    "probabilities": {
+     "interested": 0.0011211114450375011,
+     "meeting_requested": 0.0006817985090819761,
+     "not_now": 0.001096051414641213,
+     "ooo": 0.0007296414859471358,
+     "referral": 0.0006516586955991429,
+     "unclear": 0.007156695969917621,
+     "unsubscribe": 0.9885630424797754
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 149.7,
+  "model": "drex-max-v1.2",
+  "request_id": "req_db6e1c1bfd385d4b20540245dbfe6cb4",
+  "usage": {
+   "input_tokens": 342,
+   "output_tokens": 223
+  }
+ },
+ "89150ffc3ca6095d9c4f6b35": {
+  "_latency_ms": 427.3,
+  "answers": {
+   "bucket": {
+    "choice": "meeting_requested",
+    "confidence": 0.9965970021241447,
+    "probabilities": {
+     "interested": 0.0016986239062850756,
+     "meeting_requested": 0.9970831446778384,
+     "not_now": 0.00031171556284347355,
+     "ooo": 0.00020287062565619738,
+     "referral": 0.00027217704806036815,
+     "unclear": 0.00025433014235934955,
+     "unsubscribe": 0.00017713803695706062
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9984567519004255,
+    "probabilities": {
+     "Does": 0.0007716240497872763,
+     "none": 0.9992283759502127
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "none",
+    "confidence": 0.9705912809928154,
+    "probabilities": {
+     "Tuesday": 0.014704359503592333,
+     "none": 0.9852956404964077
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 111.5,
+  "model": "drex-max-v1.2",
+  "request_id": "req_1e063c0a0cf0cda523d2ab829783cc10",
+  "usage": {
+   "input_tokens": 495,
+   "output_tokens": 415
+  }
+ },
+ "8a74e3e3e124f67dd23d900d": {
+  "_latency_ms": 627.9,
+  "answers": {
+   "q0": {
+    "confidence": 0.997770485143,
+    "noul": 0.002229514857295665,
+    "type": "noul"
+   },
+   "q1": {
+    "confidence": 0.997614408319,
+    "noul": 0.002385591681318525,
+    "type": "noul"
+   },
+   "q2": {
+    "confidence": 0.99796285011,
+    "noul": 0.002037149890052013,
+    "type": "noul"
+   },
+   "q3": {
+    "confidence": 0.997820211444,
+    "noul": 0.0021797885563835735,
+    "type": "noul"
+   },
+   "q4": {
+    "confidence": 0.998941402723,
+    "noul": 0.0010585972773339185,
+    "type": "noul"
+   },
+   "q5": {
+    "confidence": 0.996873291297,
+    "noul": 0.0031267087033006727,
+    "type": "noul"
+   },
+   "q6": {
+    "confidence": 0.997916369995,
+    "noul": 0.0020836300046752367,
+    "type": "noul"
+   },
+   "q7": {
+    "confidence": 0.9995198716709097,
+    "noul": 0.9995198716709097,
+    "type": "noul"
+   },
+   "q8": {
+    "confidence": 0.998096173502,
+    "noul": 0.001903826497667451,
+    "type": "noul"
+   },
+   "q9": {
+    "confidence": 0.996873289904,
+    "noul": 0.003126710095916532,
+    "type": "noul"
+   }
+  },
+  "evaluation_time_ms": 197.1,
+  "model": "drex-max-v1.2",
+  "request_id": "req_0472398fcaba03daac4c90c1a29a0879",
+  "usage": {
+   "input_tokens": 2291,
+   "output_tokens": 372
+  }
+ },
+ "903c6a16b4f817884ad56246": {
+  "_latency_ms": 422.6,
+  "answers": {
+   "bucket": {
+    "choice": "unsubscribe",
+    "confidence": 0.9989890363950199,
+    "probabilities": {
+     "interested": 0.00012362842116711545,
+     "meeting_requested": 8.807454824131294e-05,
+     "not_now": 0.0001621558464468914,
+     "ooo": 8.610587092968275e-05,
+     "referral": 0.0002032877730275035,
+     "unclear": 0.0002032877730275035,
+     "unsubscribe": 0.99913345976716
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9989474664623698,
+    "probabilities": {
+     "Never": 0.00029192288534894147,
+     "Who": 0.0004097661397378414,
+     "none": 0.9992983109749132
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 112.3,
+  "model": "drex-max-v1.2",
+  "request_id": "req_8948e26727b80682c96289cf677a3180",
+  "usage": {
+   "input_tokens": 414,
+   "output_tokens": 344
+  }
+ },
+ "93c97ba0a52e3d9575c2028e": {
+  "_latency_ms": 537.1,
+  "answers": {
+   "bucket": {
+    "choice": "meeting_requested",
+    "confidence": 0.9975174436327814,
+    "probabilities": {
+     "interested": 0.0010816417549622931,
+     "meeting_requested": 0.997872094542384,
+     "not_now": 0.0002325247564938364,
+     "ooo": 0.0001547918081837623,
+     "referral": 0.000311961894318268,
+     "unclear": 0.0001813313609947966,
+     "unsubscribe": 0.0001656538826630083
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "none",
+    "confidence": 0.971873050477001,
+    "probabilities": {
+     "Friday": 0.014063474761499488,
+     "none": 0.9859365252385005
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 211.3,
+  "model": "drex-max-v1.2",
+  "request_id": "req_c53774a4de291ce81911774aa8a2c9c2",
+  "usage": {
+   "input_tokens": 433,
+   "output_tokens": 314
+  }
+ },
+ "943e20a43fd538adde46f85a": {
+  "_latency_ms": 808.0,
+  "answers": {
+   "q0": {
+    "confidence": 0.996500431587,
+    "noul": 0.0034995684133355526,
+    "type": "noul"
+   },
+   "q1": {
+    "confidence": 0.996420704658,
+    "noul": 0.0035792953423342275,
+    "type": "noul"
+   },
+   "q2": {
+    "confidence": 0.9994744560150906,
+    "noul": 0.9994744560150906,
+    "type": "noul"
+   },
+   "q3": {
+    "confidence": 0.998642944431,
+    "noul": 0.0013570555686633447,
+    "type": "noul"
+   },
+   "q4": {
+    "confidence": 0.998547856457,
+    "noul": 0.0014521435433045792,
+    "type": "noul"
+   },
+   "q5": {
+    "confidence": 0.998731815575,
+    "noul": 0.0012681844245457834,
+    "type": "noul"
+   },
+   "q6": {
+    "confidence": 0.998220787186,
+    "noul": 0.0017792128137862555,
+    "type": "noul"
+   },
+   "q7": {
+    "confidence": 0.997077710905,
+    "noul": 0.002922289095240005,
+    "type": "noul"
+   },
+   "q8": {
+    "confidence": 0.998096173502,
+    "noul": 0.001903826497667451,
+    "type": "noul"
+   },
+   "q9": {
+    "confidence": 0.9990328376466164,
+    "noul": 0.9990328376466164,
+    "type": "noul"
+   }
+  },
+  "evaluation_time_ms": 184.4,
+  "model": "drex-max-v1.2",
+  "request_id": "req_66a127809fe6c7735f71beca3bba3f83",
+  "usage": {
+   "input_tokens": 2275,
+   "output_tokens": 372
+  }
+ },
+ "950717ba647e35748da7ee67": {
+  "_latency_ms": 528.8,
+  "answers": {
+   "bucket": {
+    "choice": "interested",
+    "confidence": 0.9907685076291676,
+    "probabilities": {
+     "interested": 0.9920872922535723,
+     "meeting_requested": 0.0018500651806564721,
+     "not_now": 0.0008774008602649463,
+     "ooo": 0.0005099991591543608,
+     "referral": 0.0009823976877435382,
+     "unclear": 0.0031828456994540465,
+     "unsubscribe": 0.0005099991591543608
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9984062007818009,
+    "probabilities": {
+     "Sounds": 0.0005372711668094135,
+     "Tell": 0.000525261645323268,
+     "none": 0.9989374671878674
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 216.9,
+  "model": "drex-max-v1.2",
+  "request_id": "req_64c75404ad9994c26376bf0f1d1ce0f8",
+  "usage": {
+   "input_tokens": 420,
+   "output_tokens": 343
+  }
+ },
+ "9e96504ba37f9f9c049b7c39": {
+  "_latency_ms": 552.6,
+  "answers": {
+   "bucket": {
+    "choice": "interested",
+    "confidence": 0.9551742443150636,
+    "probabilities": {
+     "interested": 0.9615779236986259,
+     "meeting_requested": 0.016435048992089887,
+     "not_now": 0.0025170346914915433,
+     "ooo": 0.003016004483211654,
+     "referral": 0.0024607718665950805,
+     "unclear": 0.01253016070025036,
+     "unsubscribe": 0.001463055567735573
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9970208074430296,
+    "probabilities": {
+     "Interesting": 0.0005015775766210867,
+     "Outreach": 0.0014845507946924126,
+     "none": 0.9980138716286865
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 227.2,
+  "model": "drex-max-v1.2",
+  "request_id": "req_54aa086ea633cc1e3f73e0bfeb919c65",
+  "usage": {
+   "input_tokens": 426,
+   "output_tokens": 340
+  }
+ },
+ "aa3cb308adee55f0032520e9": {
+  "_latency_ms": 675.8,
+  "answers": {
+   "q0": {
+    "confidence": 0.998731815575,
+    "noul": 0.0012681844245457834,
+    "type": "noul"
+   },
+   "q1": {
+    "confidence": 0.991005794926,
+    "noul": 0.008994205074287663,
+    "type": "noul"
+   },
+   "q2": {
+    "confidence": 0.998138650118,
+    "noul": 0.0018613498824571395,
+    "type": "noul"
+   },
+   "q3": {
+    "confidence": 0.999075553186,
+    "noul": 0.0009244468143106839,
+    "type": "noul"
+   },
+   "q4": {
+    "confidence": 0.9996255384561347,
+    "noul": 0.9996255384561347,
+    "type": "noul"
+   },
+   "q5": {
+    "confidence": 0.998299305203,
+    "noul": 0.0017006947969001598,
+    "type": "noul"
+   },
+   "q6": {
+    "confidence": 0.999310789241,
+    "noul": 0.0006892107589846598,
+    "type": "noul"
+   },
+   "q7": {
+    "confidence": 0.998008296388,
+    "noul": 0.0019917036119183468,
+    "type": "noul"
+   },
+   "q8": {
+    "confidence": 0.999370338897,
+    "noul": 0.0006296611030361076,
+    "type": "noul"
+   },
+   "q9": {
+    "confidence": 0.998965040881,
+    "noul": 0.001034959119487251,
+    "type": "noul"
+   }
+  },
+  "evaluation_time_ms": 203.3,
+  "model": "drex-max-v1.2",
+  "request_id": "req_ffa11c4141cec3dc719d7b9490aee544",
+  "usage": {
+   "input_tokens": 2308,
+   "output_tokens": 375
+  }
+ },
+ "ac7d6389f12ada390e426ef7": {
+  "_latency_ms": 455.1,
+  "answers": {
+   "bucket": {
+    "choice": "unsubscribe",
+    "confidence": 0.998070751654536,
+    "probabilities": {
+     "interested": 0.00029831304873276807,
+     "meeting_requested": 0.00020777181528036507,
+     "not_now": 0.0005249505786592423,
+     "ooo": 0.00016202811577595598,
+     "referral": 0.0001941480207982515,
+     "unclear": 0.0002664298597225643,
+     "unsubscribe": 0.9983463585610308
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 142,
+  "model": "drex-max-v1.2",
+  "request_id": "req_84c5364815c5bffa05de077090636db4",
+  "usage": {
+   "input_tokens": 357,
+   "output_tokens": 227
+  }
+ },
+ "b6da4527726375bc4b6df23b": {
+  "_latency_ms": 450.4,
+  "answers": {
+   "bucket": {
+    "choice": "interested",
+    "confidence": 0.8927341668014539,
+    "probabilities": {
+     "interested": 0.9080578572583892,
+     "meeting_requested": 0.024392541458015008,
+     "not_now": 0.00408927924700348,
+     "ooo": 0.0019836973714319477,
+     "referral": 0.05028383786671663,
+     "unclear": 0.00902135134158826,
+     "unsubscribe": 0.0021714354568554838
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.99234099843165,
+    "probabilities": {
+     "Forwarding": 0.003829500784175035,
+     "none": 0.996170499215825
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 123.9,
+  "model": "drex-max-v1.2",
+  "request_id": "req_2ff2acec71806dc828067e6d3bc0e1f6",
+  "usage": {
+   "input_tokens": 420,
+   "output_tokens": 308
+  }
+ },
+ "c17b908d4c92dc9027df2b19": {
+  "_latency_ms": 510.8,
+  "answers": {
+   "bucket": {
+    "choice": "unclear",
+    "confidence": 0.3761305288037626,
+    "probabilities": {
+     "interested": 0.005794657580475962,
+     "meeting_requested": 0.0042225794360777275,
+     "not_now": 0.006343064102191209,
+     "ooo": 0.004035914912111186,
+     "referral": 0.4446877682038844,
+     "unclear": 0.46525473897465364,
+     "unsubscribe": 0.06966127679060591
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 201.9,
+  "model": "drex-max-v1.2",
+  "request_id": "req_cc52b51759344fcd86c92fa9e98fdbb0",
+  "usage": {
+   "input_tokens": 356,
+   "output_tokens": 219
+  }
+ },
+ "c2c008575efb35545765d587": {
+  "_latency_ms": 642.2,
+  "answers": {
+   "q0": {
+    "confidence": 0.998138650118,
+    "noul": 0.0018613498824571395,
+    "type": "noul"
+   },
+   "q1": {
+    "confidence": 0.987698418306,
+    "noul": 0.012301581694064614,
+    "type": "noul"
+   },
+   "q2": {
+    "confidence": 0.994510868677,
+    "noul": 0.005489131323284573,
+    "type": "noul"
+   },
+   "q3": {
+    "confidence": 0.992137659884,
+    "noul": 0.007862340115666415,
+    "type": "noul"
+   },
+   "q4": {
+    "confidence": 0.997447434723,
+    "noul": 0.002552565276816433,
+    "type": "noul"
+   },
+   "q5": {
+    "confidence": 0.980801168758,
+    "noul": 0.019198831242318568,
+    "type": "noul"
+   },
+   "q6": {
+    "confidence": 0.997719626083,
+    "noul": 0.002280373916613098,
+    "type": "noul"
+   },
+   "q7": {
+    "confidence": 0.991590593229,
+    "noul": 0.00840940677052048,
+    "type": "noul"
+   },
+   "q8": {
+    "confidence": 0.970153638815,
+    "noul": 0.02984636118492448,
+    "type": "noul"
+   },
+   "q9": {
+    "confidence": 0.991777017157,
+    "noul": 0.008222982843475267,
+    "type": "noul"
+   }
+  },
+  "evaluation_time_ms": 167.9,
+  "model": "drex-max-v1.2",
+  "request_id": "req_7132d8d4b5aaf42ee61c15ef8286d607",
+  "usage": {
+   "input_tokens": 2274,
+   "output_tokens": 369
+  }
+ },
+ "c438e3706d0b38745f9f2f08": {
+  "_latency_ms": 553.9,
+  "answers": {
+   "bucket": {
+    "choice": "not_now",
+    "confidence": 0.9696832646863911,
+    "probabilities": {
+     "interested": 0.004098690132808508,
+     "meeting_requested": 0.003917502256448652,
+     "not_now": 0.9740142268740495,
+     "ooo": 0.0014164653901380315,
+     "referral": 0.014535998057702082,
+     "unclear": 0.0011557006560427572,
+     "unsubscribe": 0.0008614166328105055
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9951199955670909,
+    "probabilities": {
+     "Reach": 0.0024400022164545363,
+     "none": 0.9975599977835454
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "after January",
+    "confidence": 0.9974636311509084,
+    "probabilities": {
+     "after January": 0.9987318155754542,
+     "none": 0.0012681844245457834
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 202.6,
+  "model": "drex-max-v1.2",
+  "request_id": "req_f7248317ce3c6aa893a7f5fde07fd8e2",
+  "usage": {
+   "input_tokens": 492,
+   "output_tokens": 410
+  }
+ },
+ "cd4d88ae1cb8bab003b2b247": {
+  "_latency_ms": 496.6,
+  "answers": {
+   "bucket": {
+    "choice": "unsubscribe",
+    "confidence": 0.9917978858152983,
+    "probabilities": {
+     "interested": 0.0008393604446362341,
+     "meeting_requested": 0.00054627234434131,
+     "not_now": 0.0038171959399042952,
+     "ooo": 0.00040717122081218734,
+     "referral": 0.0005221238474065904,
+     "unclear": 0.0008982597897864866,
+     "unsubscribe": 0.9929696164131129
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 168.6,
+  "model": "drex-max-v1.2",
+  "request_id": "req_7069150b76015cd33392619989273a2b",
+  "usage": {
+   "input_tokens": 343,
+   "output_tokens": 224
+  }
+ },
+ "d2bcf14710702fc447132fa9": {
+  "_latency_ms": 516.1,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.9995578337865253,
+    "probabilities": {
+     "interested": 7.694063176324631e-05,
+     "meeting_requested": 4.472261591854728e-05,
+     "not_now": 0.00010091823199981046,
+     "ooo": 0.9996210003884503,
+     "referral": 5.481353689970661e-05,
+     "unclear": 4.679105806872362e-05,
+     "unsubscribe": 5.481353689970661e-05
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9991026792122488,
+    "probabilities": {
+     "Messages": 0.0004486603938755434,
+     "none": 0.9995513396061244
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "2026-12-21",
+    "confidence": 0.9995340669571617,
+    "probabilities": {
+     "2026-12-21": 0.9997670334785809,
+     "none": 0.00023296652141909706
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 192.1,
+  "model": "drex-max-v1.2",
+  "request_id": "req_e5186138c019a3e4b381816b52866cce",
+  "usage": {
+   "input_tokens": 511,
+   "output_tokens": 430
+  }
+ },
+ "d73a2e0a060c8561e2784eca": {
+  "_latency_ms": 460.2,
+  "answers": {
+   "bucket": {
+    "choice": "ooo",
+    "confidence": 0.9976458850804628,
+    "probabilities": {
+     "interested": 0.0004000789657676509,
+     "meeting_requested": 0.0001382633259056467,
+     "not_now": 0.0003654890908882707,
+     "ooo": 0.9979821872118254,
+     "referral": 0.0007706610234777426,
+     "unclear": 0.00016196900801108193,
+     "unsubscribe": 0.0001813513741241754
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "gabriel.fischer@summithealth.com",
+    "confidence": 0.9983854328518789,
+    "probabilities": {
+     "gabriel.fischer@summithealth.com": 0.9991927164259394,
+     "none": 0.0008072835740605861
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Gabriel Fischer",
+    "confidence": 0.9973464761704005,
+    "probabilities": {
+     "Gabriel Fischer": 0.9986732380852003,
+     "none": 0.001326761914799732
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "Tuesday, January 12",
+    "confidence": 0.9982327661322052,
+    "probabilities": {
+     "Tuesday, January 12": 0.9991163830661026,
+     "none": 0.0008836169338973462
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 116,
+  "model": "drex-max-v1.2",
+  "request_id": "req_217af32f2424d8a70b25e8889fa52e71",
+  "usage": {
+   "input_tokens": 588,
+   "output_tokens": 533
+  }
+ },
+ "dec2c8954829747fef87be5b": {
+  "_latency_ms": 476.4,
+  "answers": {
+   "bucket": {
+    "choice": "meeting_requested",
+    "confidence": 0.9941109997423586,
+    "probabilities": {
+     "interested": 0.0030509288263699096,
+     "meeting_requested": 0.9949522854934503,
+     "not_now": 0.00043661317508199196,
+     "ooo": 0.00027780495755303164,
+     "referral": 0.0006558704537627952,
+     "unclear": 0.0003727107117392369,
+     "unsubscribe": 0.0002537863820427541
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "none",
+    "confidence": 0.9541649563626298,
+    "probabilities": {
+     "Monday": 0.02291752181868506,
+     "none": 0.9770824781813149
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 151.6,
+  "model": "drex-max-v1.2",
+  "request_id": "req_b97b0de813e9ff12517d8adda853fc0e",
+  "usage": {
+   "input_tokens": 437,
+   "output_tokens": 318
+  }
+ },
+ "df734358382d29f3e466fa27": {
+  "_latency_ms": 825.0,
+  "answers": {
+   "q0": {
+    "confidence": 0.998446115372,
+    "noul": 0.0015538846277970313,
+    "type": "noul"
+   },
+   "q1": {
+    "confidence": 0.997868832779,
+    "noul": 0.002131167221319311,
+    "type": "noul"
+   },
+   "q2": {
+    "confidence": 0.993718482232,
+    "noul": 0.006281517768374472,
+    "type": "noul"
+   },
+   "q3": {
+    "confidence": 0.997719623993,
+    "noul": 0.0022803760073105027,
+    "type": "noul"
+   },
+   "q4": {
+    "confidence": 0.998841332752,
+    "noul": 0.0011586672480758207,
+    "type": "noul"
+   },
+   "q5": {
+    "confidence": 0.992972070853,
+    "noul": 0.007027929147096714,
+    "type": "noul"
+   },
+   "q6": {
+    "confidence": 0.995616635479,
+    "noul": 0.004383364520872655,
+    "type": "noul"
+   },
+   "q7": {
+    "confidence": 0.997820210282,
+    "noul": 0.002179789717999128,
+    "type": "noul"
+   },
+   "q8": {
+    "confidence": 0.996942965228,
+    "noul": 0.0030570347716203363,
+    "type": "noul"
+   },
+   "q9": {
+    "confidence": 0.996083284166,
+    "noul": 0.0039167158340969776,
+    "type": "noul"
+   }
+  },
+  "evaluation_time_ms": 187.5,
+  "model": "drex-max-v1.2",
+  "request_id": "req_ca81c395ab07c403a04a30dfa59859de",
+  "usage": {
+   "input_tokens": 2286,
+   "output_tokens": 375
+  }
+ },
+ "e28f525857482d1ed8e45039": {
+  "_latency_ms": 547.1,
+  "answers": {
+   "bucket": {
+    "choice": "meeting_requested",
+    "confidence": 0.9685615836371948,
+    "probabilities": {
+     "interested": 0.015895978365776973,
+     "meeting_requested": 0.9730527859747384,
+     "not_now": 0.0023268576411504,
+     "ooo": 0.0011545598352789802,
+     "referral": 0.0012355773360944377,
+     "unclear": 0.005370692603188858,
+     "unsubscribe": 0.0009635482437718938
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.9974636311509084,
+    "probabilities": {
+     "What": 0.0012681844245457834,
+     "none": 0.9987318155754542
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "none",
+    "confidence": 0.803253319907983,
+    "probabilities": {
+     "none": 0.9016266599539915,
+     "tomorrow": 0.09837334004600853
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 203.8,
+  "model": "drex-max-v1.2",
+  "request_id": "req_a0de69cf360247c20509ceb3200a9519",
+  "usage": {
+   "input_tokens": 486,
+   "output_tokens": 404
+  }
+ },
+ "eebbb3066bd9b8b4f27c476c": {
+  "_latency_ms": 502.5,
+  "answers": {
+   "bucket": {
+    "choice": "referral",
+    "confidence": 0.9990404179092108,
+    "probabilities": {
+     "interested": 0.0002853632039650193,
+     "meeting_requested": 0.00011816854168811445,
+     "not_now": 0.00010087345765850767,
+     "ooo": 0.00011552708503485208,
+     "referral": 0.9991775010650379,
+     "unclear": 0.00013230943227762493,
+     "unsubscribe": 7.025721433802912e-05
+    },
+    "type": "choice"
+   },
+   "referral_email": {
+    "choice": "fatima.khan@tyrell.io",
+    "confidence": 0.9995646115386185,
+    "probabilities": {
+     "fatima.khan@tyrell.io": 0.9997823057693093,
+     "none": 0.00021769423069078808
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "Fatima Khan",
+    "confidence": 0.9983108213493472,
+    "probabilities": {
+     "Fatima Khan": 0.9991554106746736,
+     "none": 0.0008445893253263808
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 186,
+  "model": "drex-max-v1.2",
+  "request_id": "req_359cb5fdb1ba666ea722818a6d482f81",
+  "usage": {
+   "input_tokens": 511,
+   "output_tokens": 435
+  }
+ },
+ "f99d0fb2207aba18fc5d6de8": {
+  "_latency_ms": 547.5,
+  "answers": {
+   "bucket": {
+    "choice": "unsubscribe",
+    "confidence": 0.9879262045552374,
+    "probabilities": {
+     "interested": 0.0003792012087758467,
+     "meeting_requested": 0.000855682024001616,
+     "not_now": 0.0007642281891988889,
+     "ooo": 0.0009580798298094696,
+     "referral": 0.004357101634780975,
+     "unclear": 0.0030346746375154595,
+     "unsubscribe": 0.9896510324759178
+    },
+    "type": "choice"
+   },
+   "referral_name": {
+    "choice": "none",
+    "confidence": 0.998823203822619,
+    "probabilities": {
+     "Otter Data": 0.0005883980886904626,
+     "none": 0.9994116019113095
+    },
+    "type": "choice"
+   },
+   "return_date": {
+    "choice": "none",
+    "confidence": 0.9983854344803775,
+    "probabilities": {
+     "in October": 0.0008072827598112409,
+     "none": 0.9991927172401888
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 216.2,
+  "model": "drex-max-v1.2",
+  "request_id": "req_d45b4c95f92d61ff97cef0ba4bf6a840",
+  "usage": {
+   "input_tokens": 493,
+   "output_tokens": 410
+  }
+ },
+ "feb788f8e143a4581973ff15": {
+  "_latency_ms": 1188.5,
+  "answers": {
+   "p0": {
+    "choice": "marketing",
+    "confidence": 0.9421304726920405,
+    "probabilities": {
+     "customer_success": 0.00197721830303602,
+     "engineering": 0.0027753796726092995,
+     "executive": 0.0026526916611543895,
+     "finance": 0.0011492810375333515,
+     "it_security": 0.0012580495018723217,
+     "marketing": 0.9469529333010371,
+     "none": 0.0013162349271070891,
+     "other": 0.0008962513475440128,
+     "people": 0.0007479748992604792,
+     "product": 0.002903743396630201,
+     "revops": 0.02323810183345558,
+     "sales": 0.01413214011876014
+    },
+    "type": "choice"
+   },
+   "p1": {
+    "choice": "revops",
+    "confidence": 0.9075330809876183,
+    "probabilities": {
+     "customer_success": 0.005406073171227432,
+     "engineering": 0.010895201687763966,
+     "executive": 0.006932312930150268,
+     "finance": 0.0031423412012054034,
+     "it_security": 0.005285229413315541,
+     "marketing": 0.019610987528721622,
+     "none": 0.009953222941743245,
+     "other": 0.0025638506628439376,
+     "people": 0.0019993842123216827,
+     "product": 0.005917703132160263,
+     "revops": 0.9152386575719834,
+     "sales": 0.01305503554656322
+    },
+    "type": "choice"
+   },
+   "p10": {
+    "choice": "customer_success",
+    "confidence": 0.9435523493129337,
+    "probabilities": {
+     "customer_success": 0.9482563202035226,
+     "engineering": 0.006131190382364328,
+     "executive": 0.00880299328250969,
+     "finance": 0.0024266827549724373,
+     "it_security": 0.0018087590701072508,
+     "marketing": 0.0043679438826326215,
+     "none": 0.004781328173973252,
+     "other": 0.0030422259793208336,
+     "people": 0.007862148859538677,
+     "product": 0.004890647284181037,
+     "revops": 0.0039011058660997243,
+     "sales": 0.003728654260777629
+    },
+    "type": "choice"
+   },
+   "p11": {
+    "choice": "customer_success",
+    "confidence": 0.7097684563795466,
+    "probabilities": {
+     "customer_success": 0.7339544183479176,
+     "engineering": 0.010953391733829898,
+     "executive": 0.09171210833522511,
+     "finance": 0.007803345910501473,
+     "it_security": 0.005559210114435323,
+     "marketing": 0.007291673104918929,
+     "none": 0.027674551627943196,
+     "other": 0.008936922859904144,
+     "people": 0.08007916685072122,
+     "product": 0.008737154170718934,
+     "revops": 0.010006383838965247,
+     "sales": 0.007291673104918929
+    },
+    "type": "choice"
+   },
+   "p12": {
+    "choice": "none",
+    "confidence": 0.9970537267398814,
+    "probabilities": {
+     "customer_success": 0.00021229948730726967,
+     "engineering": 0.00017717641314503638,
+     "executive": 0.0003908687662825261,
+     "finance": 0.00025438526080591006,
+     "it_security": 0.00019394457244063413,
+     "marketing": 0.00014620241063406671,
+     "none": 0.9972992495115579,
+     "other": 0.0003652392899483318,
+     "people": 0.00020755388892639467,
+     "product": 0.00027223574802501434,
+     "revops": 0.0002377049659845736,
+     "sales": 0.00024313968494231474
+    },
+    "type": "choice"
+   },
+   "p13": {
+    "choice": "finance",
+    "confidence": 0.7031311650944017,
+    "probabilities": {
+     "customer_success": 0.009272744231432846,
+     "engineering": 0.03852414815750801,
+     "executive": 0.01955228348595904,
+     "finance": 0.7278702346698682,
+     "it_security": 0.009923430397866964,
+     "marketing": 0.0605466435281576,
+     "none": 0.04030590595403412,
+     "other": 0.02045658646687494,
+     "people": 0.006172866129349024,
+     "product": 0.014906758332618628,
+     "revops": 0.04030590595403412,
+     "sales": 0.012162492692296438
+    },
+    "type": "choice"
+   },
+   "p14": {
+    "choice": "revops",
+    "confidence": 0.7513032977378717,
+    "probabilities": {
+     "customer_success": 0.022193718378834444,
+     "engineering": 0.04275114758402155,
+     "executive": 0.014444118436506784,
+     "finance": 0.01178501814416037,
+     "it_security": 0.01852197514836411,
+     "marketing": 0.027823306687955136,
+     "none": 0.03732852524237254,
+     "other": 0.009400518331992081,
+     "people": 0.006118042353348951,
+     "product": 0.011012268085418244,
+     "revops": 0.7720280229263824,
+     "sales": 0.026593338680643338
+    },
+    "type": "choice"
+   },
+   "p2": {
+    "choice": "revops",
+    "confidence": 0.9410644379181461,
+    "probabilities": {
+     "customer_success": 0.004260038088164851,
+     "engineering": 0.0063993358991942745,
+     "executive": 0.004663209964936186,
+     "finance": 0.002649955723189565,
+     "it_security": 0.004071719538541122,
+     "marketing": 0.011261107565241348,
+     "none": 0.005587631452833484,
+     "other": 0.002113781667586473,
+     "people": 0.0015058869251215077,
+     "product": 0.004663209964936186,
+     "revops": 0.9459757347583005,
+     "sales": 0.0068483884519544595
+    },
+    "type": "choice"
+   },
+   "p3": {
+    "choice": "engineering",
+    "confidence": 0.9187320129012649,
+    "probabilities": {
+     "customer_success": 0.007673508611163847,
+     "engineering": 0.9255043451594929,
+     "executive": 0.006853377140960255,
+     "finance": 0.003722396513251836,
+     "it_security": 0.0033245548520581206,
+     "marketing": 0.006550417920945903,
+     "none": 0.013201472692172504,
+     "other": 0.0033245548520581206,
+     "people": 0.0018057243791883301,
+     "product": 0.013201472692172504,
+     "revops": 0.010064871532976884,
+     "sales": 0.004773303653558798
+    },
+    "type": "choice"
+   },
+   "p4": {
+    "choice": "people",
+    "confidence": 0.9958584945645849,
+    "probabilities": {
+     "customer_success": 0.0003409151168126519,
+     "engineering": 0.0005605817528189613,
+     "executive": 0.0005733990799921538,
+     "finance": 0.00027815433507180756,
+     "it_security": 0.0002169147960255118,
+     "marketing": 0.00023213617239903038,
+     "none": 0.00030447883752442813,
+     "other": 0.00031856113360828283,
+     "people": 0.9962036200175362,
+     "product": 0.00032584480387394814,
+     "revops": 0.00030447883752442813,
+     "sales": 0.0003409151168126519
+    },
+    "type": "choice"
+   },
+   "p5": {
+    "choice": "customer_success",
+    "confidence": 0.8899621606591404,
+    "probabilities": {
+     "customer_success": 0.899131980604212,
+     "engineering": 0.006509260071771291,
+     "executive": 0.014688393455561829,
+     "finance": 0.00519222060922317,
+     "it_security": 0.0036163244874218713,
+     "marketing": 0.01607850960208505,
+     "none": 0.011716443773603136,
+     "other": 0.005946481455490384,
+     "people": 0.010001632289327718,
+     "product": 0.0071252982266581345,
+     "revops": 0.00745484761717082,
+     "sales": 0.012538607807474667
+    },
+    "type": "choice"
+   },
+   "p6": {
+    "choice": "none",
+    "confidence": 0.9972963013644452,
+    "probabilities": {
+     "customer_success": 0.00016559569784733007,
+     "engineering": 0.00016559569784733007,
+     "executive": 0.00029140412518978545,
+     "finance": 0.00021234683208436352,
+     "it_security": 0.00021234683208436352,
+     "marketing": 0.00018965157438070846,
+     "none": 0.9975216095840748,
+     "other": 0.0003337356820384049,
+     "people": 0.0001854124262162572,
+     "product": 0.00026025938395369906,
+     "revops": 0.00020760017124833195,
+     "sales": 0.0002544419930346626
+    },
+    "type": "choice"
+   },
+   "p7": {
+    "choice": "executive",
+    "confidence": 0.5532443584173337,
+    "probabilities": {
+     "customer_success": 0.011047365807712534,
+     "engineering": 0.032697583688295284,
+     "executive": 0.5904739952158892,
+     "finance": 0.010322984058039648,
+     "it_security": 0.009219682552188871,
+     "marketing": 0.051389309264605824,
+     "none": 0.17419540460307104,
+     "other": 0.014821457317696986,
+     "people": 0.009013596703900477,
+     "product": 0.013849605470812189,
+     "revops": 0.029202926196832135,
+     "sales": 0.053766089120955846
+    },
+    "type": "choice"
+   },
+   "p8": {
+    "choice": "engineering",
+    "confidence": 0.5002174139391039,
+    "probabilities": {
+     "customer_success": 0.011351132209380338,
+     "engineering": 0.5418659627775119,
+     "executive": 0.10171170123924073,
+     "finance": 0.011876132731887243,
+     "it_security": 0.011610662017183845,
+     "marketing": 0.04934004484822191,
+     "none": 0.14603484159730085,
+     "other": 0.028038409534249024,
+     "people": 0.006450494498938838,
+     "product": 0.04715892455926335,
+     "revops": 0.030005908631915,
+     "sales": 0.014555785354907046
+    },
+    "type": "choice"
+   },
+   "p9": {
+    "choice": "product",
+    "confidence": 0.5049700444713444,
+    "probabilities": {
+     "customer_success": 0.012245327969848787,
+     "engineering": 0.1930849072094788,
+     "executive": 0.020595909402180607,
+     "finance": 0.011186619961203065,
+     "it_security": 0.010219446997301962,
+     "marketing": 0.06523660962261382,
+     "none": 0.09366491999606354,
+     "other": 0.01402417561463949,
+     "people": 0.007791360842569521,
+     "product": 0.546222540765399,
+     "revops": 0.01402417561463949,
+     "sales": 0.01170400600406191
+    },
+    "type": "choice"
+   },
+   "s0": {
+    "choice": "manager",
+    "confidence": 0.9967600009224586,
+    "probabilities": {
+     "c_level": 0.00034132728843125663,
+     "director": 0.0007702180516484009,
+     "ic": 0.0009440053518667453,
+     "manager": 0.997408000737967,
+     "vp": 0.000536448570086607
+    },
+    "type": "choice"
+   },
+   "s1": {
+    "choice": "ic",
+    "confidence": 0.6368412756066888,
+    "probabilities": {
+     "c_level": 0.014862196658385887,
+     "director": 0.04300531039950727,
+     "ic": 0.7094730204853511,
+     "manager": 0.20930123524089564,
+     "vp": 0.023358237215860164
+    },
+    "type": "choice"
+   },
+   "s10": {
+    "choice": "vp",
+    "confidence": 0.26122704098103755,
+    "probabilities": {
+     "c_level": 0.18124303901599173,
+     "director": 0.20757188465124884,
+     "ic": 0.07013123914012734,
+     "manager": 0.13207220440780204,
+     "vp": 0.4089816327848301
+    },
+    "type": "choice"
+   },
+   "s11": {
+    "choice": "c_level",
+    "confidence": 0.8984929220643603,
+    "probabilities": {
+     "c_level": 0.9187943376514883,
+     "director": 0.020137292789444018,
+     "ic": 0.013105753781111706,
+     "manager": 0.012526396593966845,
+     "vp": 0.03543621918398907
+    },
+    "type": "choice"
+   },
+   "s12": {
+    "choice": "ic",
+    "confidence": 0.9211604743868496,
+    "probabilities": {
+     "c_level": 0.01601374399557057,
+     "director": 0.02148448698061711,
+     "ic": 0.9369283795094796,
+     "manager": 0.013364426702369946,
+     "vp": 0.012208962811962747
+    },
+    "type": "choice"
+   },
+   "s13": {
+    "choice": "ic",
+    "confidence": 0.724386577807557,
+    "probabilities": {
+     "c_level": 0.03602412319417001,
+     "director": 0.06197575334969754,
+     "ic": 0.7795092622460456,
+     "manager": 0.09309861220629483,
+     "vp": 0.029392249003792083
+    },
+    "type": "choice"
+   },
+   "s14": {
+    "choice": "ic",
+    "confidence": 0.7602621033116647,
+    "probabilities": {
+     "c_level": 0.019833360880301704,
+     "director": 0.03907795455531598,
+     "ic": 0.8082096826493317,
+     "manager": 0.10566162610386051,
+     "vp": 0.027217375811190075
+    },
+    "type": "choice"
+   },
+   "s2": {
+    "choice": "ic",
+    "confidence": 0.7009392047265947,
+    "probabilities": {
+     "c_level": 0.013914989255685399,
+     "director": 0.03678328530198602,
+     "ic": 0.7607513637812757,
+     "manager": 0.17110574181711025,
+     "vp": 0.017444619843942598
+    },
+    "type": "choice"
+   },
+   "s3": {
+    "choice": "ic",
+    "confidence": 0.8657270132257261,
+    "probabilities": {
+     "c_level": 0.011631093204855806,
+     "director": 0.028729927768346243,
+     "ic": 0.8925816105805809,
+     "manager": 0.04515351800832237,
+     "vp": 0.0219038504378946
+    },
+    "type": "choice"
+   },
+   "s4": {
+    "choice": "vp",
+    "confidence": 0.9953852353228781,
+    "probabilities": {
+     "c_level": 0.0016973036944688748,
+     "director": 0.0009645246132147632,
+     "ic": 0.0003732188416232439,
+     "manager": 0.000656764592390633,
+     "vp": 0.9963081882583025
+    },
+    "type": "choice"
+   },
+   "s5": {
+    "choice": "ic",
+    "confidence": 0.6714718433885608,
+    "probabilities": {
+     "c_level": 0.05601917454557476,
+     "director": 0.046751326767698075,
+     "ic": 0.7371774747108487,
+     "manager": 0.13225595357442005,
+     "vp": 0.02779607040145836
+    },
+    "type": "choice"
+   },
+   "s6": {
+    "choice": "ic",
+    "confidence": 0.7180105193267519,
+    "probabilities": {
+     "c_level": 0.048014701338046174,
+     "director": 0.0789527075468391,
+     "ic": 0.7744084154614016,
+     "manager": 0.0644178452896475,
+     "vp": 0.034206330364065576
+    },
+    "type": "choice"
+   },
+   "s7": {
+    "choice": "c_level",
+    "confidence": 0.43869330758631203,
+    "probabilities": {
+     "c_level": 0.5509546460690496,
+     "director": 0.04380427722414148,
+     "ic": 0.21318972349006374,
+     "manager": 0.07884615747831193,
+     "vp": 0.11320519573843325
+    },
+    "type": "choice"
+   },
+   "s8": {
+    "choice": "ic",
+    "confidence": 0.6670245174238565,
+    "probabilities": {
+     "c_level": 0.12579931037576547,
+     "director": 0.03390337078489279,
+     "ic": 0.7336196139390853,
+     "manager": 0.050928897017339686,
+     "vp": 0.05574880788291675
+    },
+    "type": "choice"
+   },
+   "s9": {
+    "choice": "ic",
+    "confidence": 0.8526169447531137,
+    "probabilities": {
+     "c_level": 0.01806525592116976,
+     "director": 0.048846063086625154,
+     "ic": 0.8820935558024909,
+     "manager": 0.03251682773132159,
+     "vp": 0.018478297458392533
+    },
+    "type": "choice"
+   }
+  },
+  "evaluation_time_ms": 422.7,
+  "model": "drex-max-v1.2",
+  "request_id": "req_5bdce78adf4b56b24c1c4e502f706e6e",
+  "usage": {
+   "input_tokens": 5990,
+   "output_tokens": 7711
+  }
+ }
+}

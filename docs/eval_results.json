@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-12-03T17:55:10",
+  "mode": "live",
+  "model": "drex-max-v1.2",
+  "hygiene": {
+    "records": 1000,
+    "true_duplicates": 180,
+    "duplicate_rate_before": 0.18,
+    "duplicate_rate_after": 0.0024,
+    "dupes_merged": 178,
+    "dupe_recall": 0.9889,
+    "dupe_precision": 1.0,
+    "wrong_merges": 0,
+    "review_queue": 2,
+    "persona_mapped_before": 0.253,
+    "persona_mapped_after": 0.995,
+    "persona_accuracy": 0.9866,
+    "persona_model_mapped": 37,
+    "persona_model_accuracy": 0.9459,
+    "l2a_attached": 227,
+    "l2a_accuracy": 1.0,
+    "health_before": 44.3,
+    "health_after": 97.7,
+    "field_changes": 3774,
+    "nightly_seconds": 20.03,
+    "rollback_restored": 3774,
+    "rollback_conflicts": 0,
+    "rollback_seconds": 7.59,
+    "rollback_byte_identical": true,
+    "stats": {
+      "contacts_normalized": 853,
+      "contact_fields_normalized": 1550,
+      "accounts_normalized": 33,
+      "ms_normalize": 5134,
+      "persona_rules": 705,
+      "persona_drex": 37,
+      "persona_unmapped": 5,
+      "ms_persona": 7309,
+      "accounts_merged": 6,
+      "ms_account_dedupe": 33,
+      "l2a_free_email": 112,
+      "l2a_exact_root": 207,
+      "l2a_attached": 227,
+      "l2a_brand_label": 20,
+      "ms_l2a": 1070,
+      "dupe_pairs_auto": 171,
+      "dupe_pairs_drex": 7,
+      "dupe_pairs_review": 2,
+      "contacts_merged": 178,
+      "dupe_clusters": 178,
+      "tasks_repointed": 8,
+      "ms_contact_dedupe": 6465
+    }
+  },
+  "replies": {
+    "drex": {
+      "n": 45,
+      "bucket_accuracy": 0.9778,
+      "per_bucket": {
+        "interested": "7/7",
+        "meeting_requested": "7/7",
+        "not_now": "7/7",
+        "ooo": "10/10",
+        "referral": "5/6",
+        "unclear": "1/1",
+        "unsubscribe": "7/7"
+      },
+      "confusions": {
+        "referral->unclear": 1
+      },
+      "return_date_exact": "15/15",
+      "referral_email_exact": "9/9",
+      "referral_name_exact": "9/9",
+      "false_referrals": 0,
+      "latency_ms_p50": 516.1,
+      "latency_ms_p95": 686.7,
+      "misses": [
+        {
+          "id": "r34",
+          "expected": "referral",
+          "got": "unclear",
+          "confidence": 0.376,
+          "return_date": null,
+          "referral": null
+        }
+      ]
+    },
+    "rules_baseline": {
+      "n": 45,
+      "bucket_accuracy": 0.6889,
+      "per_bucket": {
+        "interested": "2/7",
+        "meeting_requested": "4/7",
+        "not_now": "5/7",
+        "ooo": "10/10",
+        "referral": "4/6",
+        "unclear": "1/1",
+        "unsubscribe": "5/7"
+      },
+      "confusions": {
+        "interested->unclear": 4,
+        "meeting_requested->unclear": 3,
+        "unsubscribe->unclear": 2,
+        "referral->unclear": 2,
+        "interested->ooo": 1,
+        "not_now->unclear": 1,
+        "not_now->referral": 1
+      },
+      "return_date_exact": "14/15",
+      "referral_email_exact": "7/9",
+      "referral_name_exact": "7/9",
+      "false_referrals": 0,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "misses": [
+        {
+          "id": "r09",
+          "expected": "interested",
+          "got": "ooo",
+          "confidence": 0.5,
+          "return_date": null,
+          "referral": null
+        },
+        {
+          "id": "r16",
+          "expected": "meeting_requested",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": "2026-12-10",
+          "referral": null
+        },
+        {
+          "id": "r17",
+          "expected": "ooo",
+          "got": "ooo",
+          "confidence": 0.5,
+          "return_date": "2026-12-04",
+          "referral": null
+        },
+        {
+          "id": "r18",
+          "expected": "not_now",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": "2027-03-01",
+          "referral": null
+        },
+        {
+          "id": "r19",
+          "expected": "interested",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": null,
+          "referral": null
+        },
+        {
+          "id": "r20",
+          "expected": "unsubscribe",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": null,
+          "referral": null
+        },
+        {
+          "id": "r21",
+          "expected": "referral",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": null,
+          "referral": null
+        },
+        {
+          "id": "r29",
+          "expected": "interested",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": null,
+          "referral": null
+        },
+        {
+          "id": "r36",
+          "expected": "interested",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": null,
+          "referral": null
+        },
+        {
+          "id": "r37",
+          "expected": "not_now",
+          "got": "referral",
+          "confidence": 0.5,
+          "return_date": "2027-02-01",
+          "referral": null
+        },
+        {
+          "id": "r38",
+          "expected": "meeting_requested",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": "2026-12-07",
+          "referral": null
+        },
+        {
+          "id": "r39",
+          "expected": "unsubscribe",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": "2027-10-01",
+          "referral": null
+        },
+        {
+          "id": "r41",
+          "expected": "interested",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": null,
+          "referral": null
+        },
+        {
+          "id": "r42",
+          "expected": "referral",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": null,
+          "referral": null
+        },
+        {
+          "id": "r45",
+          "expected": "meeting_requested",
+          "got": "unclear",
+          "confidence": 0.0,
+          "return_date": "2026-12-04",
+          "referral": null
+        }
+      ]
+    }
+  },
+  "reply_e2e": {
+    "referral_contacts_created_and_linked": "9/9",
+    "ooo_followups_on_correct_day": "10/10",
+    "router_ms_p50": 27.5,
+    "triage_ms_p50": 547.8,
+    "triage_ms_max": 794.5,
+    "rollback_of_reply_removes_referral_contact": true
+  }
+}
