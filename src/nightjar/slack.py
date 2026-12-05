@@ -7,7 +7,7 @@ from typing import Any
 
 import httpx
 
-from crm_hygiene.config import Settings, get_settings
+from nightjar.config import Settings, get_settings
 
 log = logging.getLogger(__name__)
 
@@ -49,7 +49,7 @@ def hot_reply_blocks(*, bucket: str, contact: dict[str, Any], account: dict[str,
             {"type": "mrkdwn", "text": f"*Confidence*\n{confidence:.0%}"},
         ]},
         {"type": "section", "text": {"type": "mrkdwn", "text": f">{snippet}"}},
-        {"type": "context", "elements": [{"type": "mrkdwn", "text": f"run `{run_id}` · undo: `crmops rollback {run_id}`"}]},
+        {"type": "context", "elements": [{"type": "mrkdwn", "text": f"run `{run_id}` · undo: `nightjar rollback {run_id}`"}]},
     ]
     return text, blocks
 
@@ -73,5 +73,5 @@ def digest_text(summary: dict[str, Any], reply_counts: dict[str, int] | None = N
     if summary.get("dry_run"):
         parts.append(f"{summary.get('changes', 0)} field changes planned; nothing was written")
     else:
-        parts.append(f"{summary.get('changes', 0)} field changes, all reversible: `crmops rollback {summary.get('run_id')}`")
+        parts.append(f"{summary.get('changes', 0)} field changes, all reversible: `nightjar rollback {summary.get('run_id')}`")
     return "\n".join(parts)

@@ -8,4 +8,4 @@ RUN uv sync --frozen --no-dev
 ENV DUCKDB_PATH=/data/crm.duckdb
 VOLUME ["/data"]
 EXPOSE 8020
-CMD ["uv", "run", "--no-dev", "crmops", "serve", "--host", "0.0.0.0", "--port", "8020"]
+CMD ["uv", "run", "--no-dev", "nightjar", "serve", "--host", "0.0.0.0", "--port", "8020"]

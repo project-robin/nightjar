@@ -4,9 +4,9 @@ from typing import Any
 
 import pytest
 
-from crm_hygiene.crm.local import LocalCRM
-from crm_hygiene.db import connect
-from crm_hygiene.drex import Answer, DrexResult
+from nightjar.crm.local import LocalCRM
+from nightjar.db import connect
+from nightjar.drex import Answer, DrexResult
 
 
 @pytest.fixture
@@ -23,7 +23,7 @@ def crm(con):
 
 @pytest.fixture
 def seeded(con):
-    from crm_hygiene.seed import seed
+    from nightjar.seed import seed
 
     seed(con, n_records=300)
     return con

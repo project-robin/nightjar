@@ -19,8 +19,8 @@ from dataclasses import asdict, dataclass, field
 from datetime import date, datetime
 from typing import Any
 
-from crm_hygiene.drex import NONE_OPTION, DrexClient, DrexError, choice
-from crm_hygiene.replies.candidates import find_dates, find_emails, find_names, name_from_email, resolve_date
+from nightjar.drex import NONE_OPTION, DrexClient, DrexError, choice
+from nightjar.replies.candidates import find_dates, find_emails, find_names, name_from_email, resolve_date
 
 BUCKETS: dict[str, str] = {
     "interested": "Positive interest: wants to learn more, asks about pricing, features, or a trial, but has not asked for a meeting time",

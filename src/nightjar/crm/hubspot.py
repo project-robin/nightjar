@@ -1,7 +1,7 @@
 """HubSpot CRM adapter (CRM v3 objects API).
 
 Maps the sandbox field names onto HubSpot properties. Agent-owned state lives
-in custom `crmops_*` properties (created by `ensure_properties`), so a merge
+in custom `nightjar_*` properties (created by `ensure_properties`), so a merge
 is a property write + association move that rollback can undo. HubSpot's
 native merge endpoint is never called: it cannot be reversed.
 
@@ -19,22 +19,22 @@ from typing import Any
 
 import httpx
 
-from crm_hygiene.config import Settings, get_settings
-from crm_hygiene.crm.base import ObjectType
+from nightjar.config import Settings, get_settings
+from nightjar.crm.base import ObjectType
 
 API = "https://api.hubapi.com"
 
 CONTACT_MAP = {
     "first_name": "firstname", "last_name": "lastname", "email": "email", "phone": "phone", "title": "jobtitle",
     "state": "state", "country": "country", "lifecycle_stage": "lifecyclestage",
-    "persona": "crmops_persona", "seniority": "crmops_seniority", "lead_status": "crmops_reply_status",
-    "do_not_contact": "crmops_do_not_contact", "referred_by": "crmops_referred_by",
-    "merged_into": "crmops_merged_into", "is_deleted": "crmops_is_deleted", "source": "crmops_source",
-    "last_activity_at": "crmops_last_activity_at",
+    "persona": "nightjar_persona", "seniority": "nightjar_seniority", "lead_status": "nightjar_reply_status",
+    "do_not_contact": "nightjar_do_not_contact", "referred_by": "nightjar_referred_by",
+    "merged_into": "nightjar_merged_into", "is_deleted": "nightjar_is_deleted", "source": "nightjar_source",
+    "last_activity_at": "nightjar_last_activity_at",
 }
 ACCOUNT_MAP = {
     "name": "name", "domain": "domain", "employee_count": "numberofemployees", "country": "country",
-    "merged_into": "crmops_merged_into", "is_deleted": "crmops_is_deleted",
+    "merged_into": "nightjar_merged_into", "is_deleted": "nightjar_is_deleted",
 }
 TASK_MAP = {"subject": "hs_task_subject", "body": "hs_task_body", "due_date": "hs_timestamp", "status": "hs_task_status"}
 LIFECYCLE = {"lead": "lead", "mql": "marketingqualifiedlead", "sql": "salesqualifiedlead", "customer": "customer"}
@@ -48,14 +48,14 @@ ASSOC_CONTACT_TO_COMPANY = 1
 ASSOC_TASK_TO_CONTACT = 204
 
 CUSTOM_CONTACT_PROPS = [
-    ("crmops_persona", "Persona (crmops)", "string"), ("crmops_seniority", "Seniority (crmops)", "string"),
-    ("crmops_reply_status", "Reply status (crmops)", "string"), ("crmops_do_not_contact", "Do not contact (crmops)", "bool"),
-    ("crmops_referred_by", "Referred by contact id (crmops)", "string"), ("crmops_merged_into", "Merged into (crmops)", "string"),
-    ("crmops_is_deleted", "Soft-deleted (crmops)", "bool"), ("crmops_source", "Source (crmops)", "string"),
-    ("crmops_last_activity_at", "Last reply at (crmops)", "datetime"),
+    ("nightjar_persona", "Persona (nightjar)", "string"), ("nightjar_seniority", "Seniority (nightjar)", "string"),
+    ("nightjar_reply_status", "Reply status (nightjar)", "string"), ("nightjar_do_not_contact", "Do not contact (nightjar)", "bool"),
+    ("nightjar_referred_by", "Referred by contact id (nightjar)", "string"), ("nightjar_merged_into", "Merged into (nightjar)", "string"),
+    ("nightjar_is_deleted", "Soft-deleted (nightjar)", "bool"), ("nightjar_source", "Source (nightjar)", "string"),
+    ("nightjar_last_activity_at", "Last reply at (nightjar)", "datetime"),
 ]
 CUSTOM_COMPANY_PROPS = [
-    ("crmops_merged_into", "Merged into (crmops)", "string"), ("crmops_is_deleted", "Soft-deleted (crmops)", "bool"),
+    ("nightjar_merged_into", "Merged into (nightjar)", "string"), ("nightjar_is_deleted", "Soft-deleted (nightjar)", "bool"),
 ]
 
 
@@ -247,15 +247,15 @@ class HubSpotCRM:
 
     # -- setup --------------------------------------------------------------------------
     def ensure_properties(self) -> list[str]:
-        """Create the crmops property group and custom properties if missing."""
+        """Create the nightjar property group and custom properties if missing."""
         created = []
         for obj, props in (("contacts", CUSTOM_CONTACT_PROPS), ("companies", CUSTOM_COMPANY_PROPS)):
-            self._req("POST", f"/crm/v3/properties/{obj}/groups", json={"name": "crmops", "label": "CRM hygiene agent"})
+            self._req("POST", f"/crm/v3/properties/{obj}/groups", json={"name": "nightjar", "label": "Nightjar"})
             existing = {p["name"] for p in self._req("GET", f"/crm/v3/properties/{obj}").json().get("results", [])}
             for name, label, kind in props:
                 if name in existing:
                     continue
-                spec = {"name": name, "label": label, "groupName": "crmops"}
+                spec = {"name": name, "label": label, "groupName": "nightjar"}
                 if kind == "bool":
                     spec |= {"type": "enumeration", "fieldType": "booleancheckbox",
                              "options": [{"label": "Yes", "value": "true"}, {"label": "No", "value": "false"}]}

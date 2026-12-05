@@ -2,7 +2,7 @@
 
 Each reply is its own audited run (kind="reply"), so any reply's effects,
 including a referred contact the agent created, can be undone with
-`crmops rollback <run_id>`.
+`nightjar rollback <run_id>`.
 """
 
 from __future__ import annotations
@@ -14,17 +14,17 @@ from typing import Any
 
 import duckdb
 
-from crm_hygiene import slack
-from crm_hygiene.audit import AuditedCRM, finish_run, start_run
-from crm_hygiene.config import Settings, get_settings
-from crm_hygiene.crm.base import CRM
-from crm_hygiene.db import one
-from crm_hygiene.drex import DrexClient
-from crm_hygiene.hygiene.normalize import email_domain, is_free_email, normalize_name, root_domain
-from crm_hygiene.hygiene.persona import map_title_rules
-from crm_hygiene.replies.candidates import next_business_day
-from crm_hygiene.replies.classify import HOT_BUCKETS, ReplyDecision, classify_reply
-from crm_hygiene.replies.webhooks import InboundReply
+from nightjar import slack
+from nightjar.audit import AuditedCRM, finish_run, start_run
+from nightjar.config import Settings, get_settings
+from nightjar.crm.base import CRM
+from nightjar.db import one
+from nightjar.drex import DrexClient
+from nightjar.hygiene.normalize import email_domain, is_free_email, normalize_name, root_domain
+from nightjar.hygiene.persona import map_title_rules
+from nightjar.replies.candidates import next_business_day
+from nightjar.replies.classify import HOT_BUCKETS, ReplyDecision, classify_reply
+from nightjar.replies.webhooks import InboundReply
 
 NURTURE_DAYS = 90
 OOO_DEFAULT_DAYS = 7
@@ -71,7 +71,7 @@ def _task(acrm: AuditedCRM, contact_id: str, subject: str, due: date, body: str,
     tid = acrm.create(
         "task",
         {"contact_id": contact_id, "subject": subject, "body": body, "due_date": due, "status": "open",
-         "created_by": "crm-hygiene-agent", "is_deleted": False},
+         "created_by": "nightjar", "is_deleted": False},
         reason=reason,
     )
     actions.append({"action": "create_task", "task_id": tid, "contact_id": contact_id, "subject": subject, "due": due.isoformat()})

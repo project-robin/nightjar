@@ -7,7 +7,7 @@ from typing import Any
 
 import duckdb
 
-from crm_hygiene.config import REPO_ROOT, get_settings
+from nightjar.config import REPO_ROOT, get_settings
 
 SQL_DIR = REPO_ROOT / "sql"
 

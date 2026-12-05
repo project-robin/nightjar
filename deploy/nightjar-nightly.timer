@@ -1,5 +1,5 @@
 [Unit]
-Description=Run CRM hygiene every night at 02:30
+Description=Run Nightjar every night at 02:30
 
 [Timer]
 OnCalendar=*-*-* 02:30:00

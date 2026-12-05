@@ -4,16 +4,16 @@ install:
 	uv sync
 
 seed:
-	uv run crmops seed
+	uv run nightjar seed
 
 health:
-	uv run crmops health
+	uv run nightjar health
 
 dry-run:
-	uv run crmops nightly --dry-run
+	uv run nightjar nightly --dry-run
 
 nightly:
-	uv run crmops nightly --slack
+	uv run nightjar nightly --slack
 
 test:
 	uv run pytest -q
@@ -25,8 +25,8 @@ eval-live:       ## call Drex and refresh evals/cache
 	uv run python -m evals.run_evals --mode live
 
 serve:
-	uv run crmops serve --host 0.0.0.0
+	uv run nightjar serve --host 0.0.0.0
 
 demo: seed nightly
-	uv run crmops reply --file examples/smartlead_ooo_referral.json --no-slack
-	uv run crmops runs
+	uv run nightjar reply --file examples/smartlead_ooo_referral.json --no-slack
+	uv run nightjar runs

@@ -4,7 +4,7 @@ Order matters: normalize first (so matching sees clean values), then map
 personas, merge duplicate accounts, attach orphans to accounts (L2A), and
 only then dedupe contacts, so company signals and survivor fills are as
 good as they can be. Every write goes through `AuditedCRM`, so the whole
-run can be undone with `crmops rollback <run_id>`.
+run can be undone with `nightjar rollback <run_id>`.
 """
 
 from __future__ import annotations
@@ -16,14 +16,14 @@ from typing import Any
 
 import duckdb
 
-from crm_hygiene.audit import AuditedCRM, finish_run, start_run
-from crm_hygiene.config import Settings, get_settings
-from crm_hygiene.crm.base import CRM
-from crm_hygiene.db import one, rows
-from crm_hygiene.drex import DrexClient
-from crm_hygiene.hygiene import normalize as N
-from crm_hygiene.hygiene.dedupe import clusters, find_duplicates, merge_plan
-from crm_hygiene.hygiene.persona import map_title_rules, map_titles_with_drex
+from nightjar.audit import AuditedCRM, finish_run, start_run
+from nightjar.config import Settings, get_settings
+from nightjar.crm.base import CRM
+from nightjar.db import one, rows
+from nightjar.drex import DrexClient
+from nightjar.hygiene import normalize as N
+from nightjar.hygiene.dedupe import clusters, find_duplicates, merge_plan
+from nightjar.hygiene.persona import map_title_rules, map_titles_with_drex
 
 log = logging.getLogger(__name__)
 
@@ -210,7 +210,7 @@ def run_nightly(
     acrm = AuditedCRM(crm, con, run_id, dry_run=dry_run)
     if crm.provider != "local":
         # A live CRM is snapshotted into the warehouse so the SQL (L2A, health) can read it.
-        from crm_hygiene.crm.hubspot import mirror_to_warehouse
+        from nightjar.crm.hubspot import mirror_to_warehouse
 
         mirror_to_warehouse(crm, con)
     before = health(con)
@@ -239,7 +239,7 @@ def run_nightly(
         finish_run(con, run_id, {"stats": dict(stats), "changes": acrm.change_count}, status="failed", error=repr(exc))
         raise
     if crm.provider != "local" and not dry_run:
-        from crm_hygiene.crm.hubspot import mirror_to_warehouse
+        from nightjar.crm.hubspot import mirror_to_warehouse
 
         mirror_to_warehouse(crm, con)
     after = health(con)

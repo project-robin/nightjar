@@ -8,8 +8,8 @@ from typing import Any
 
 import duckdb
 
-from crm_hygiene.crm.base import ObjectType
-from crm_hygiene.db import one, rows
+from nightjar.crm.base import ObjectType
+from nightjar.db import one, rows
 
 TABLES: dict[str, tuple[str, str, str]] = {
     # object_type: (table, primary key, id prefix)

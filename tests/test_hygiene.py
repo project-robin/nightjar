@@ -1,9 +1,9 @@
 from __future__ import annotations
 
-from crm_hygiene.db import rows
-from crm_hygiene.hygiene import normalize as N
-from crm_hygiene.hygiene.dedupe import find_duplicates, merge_plan, score_pair
-from crm_hygiene.hygiene.persona import map_title_rules, map_titles_with_drex
+from nightjar.db import rows
+from nightjar.hygiene import normalize as N
+from nightjar.hygiene.dedupe import find_duplicates, merge_plan, score_pair
+from nightjar.hygiene.persona import map_title_rules, map_titles_with_drex
 from tests.conftest import FakeDrex
 
 
@@ -117,7 +117,7 @@ def test_l2a_sql_matches_subdomains_and_sister_tlds(con, crm):
 
 
 def test_nightly_improves_health_without_wrong_merges(seeded, crm):
-    from crm_hygiene.hygiene.nightly import run_nightly
+    from nightjar.hygiene.nightly import run_nightly
 
     s = run_nightly(seeded, crm, drex=None)
     assert s["health_after"]["health_score"] > s["health_before"]["health_score"] + 30

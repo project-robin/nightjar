@@ -15,16 +15,16 @@ from collections import Counter, defaultdict
 from datetime import date, datetime
 from pathlib import Path
 
-from crm_hygiene.audit import rollback
-from crm_hygiene.config import REPO_ROOT, get_settings
-from crm_hygiene.crm.local import LocalCRM
-from crm_hygiene.db import connect, one, rows, table_fingerprint
-from crm_hygiene.drex import DrexClient, ReplayCache
-from crm_hygiene.hygiene.nightly import run_nightly
-from crm_hygiene.replies.classify import classify_with_drex, classify_with_rules
-from crm_hygiene.replies.router import process_reply
-from crm_hygiene.replies.webhooks import InboundReply
-from crm_hygiene.seed import seed
+from nightjar.audit import rollback
+from nightjar.config import REPO_ROOT, get_settings
+from nightjar.crm.local import LocalCRM
+from nightjar.db import connect, one, rows, table_fingerprint
+from nightjar.drex import DrexClient, ReplayCache
+from nightjar.hygiene.nightly import run_nightly
+from nightjar.replies.classify import classify_with_drex, classify_with_rules
+from nightjar.replies.router import process_reply
+from nightjar.replies.webhooks import InboundReply
+from nightjar.seed import seed
 
 EVAL_DIR = REPO_ROOT / "evals"
 CACHE = EVAL_DIR / "cache" / "drex_cache.json"
@@ -182,7 +182,7 @@ def eval_reply_e2e(drex: DrexClient) -> dict:
                 referral_created += 1
         if c["expected_bucket"] == "ooo" and c.get("expected_return_date"):
             followup_n += 1
-            from crm_hygiene.replies.candidates import next_business_day
+            from nightjar.replies.candidates import next_business_day
             want = next_business_day(date.fromisoformat(c["expected_return_date"]))
             task = one(con, "SELECT due_date FROM crm_tasks WHERE contact_id = ? AND subject LIKE 'Follow up after%'", [res["contact_id"]])
             followup_ok += bool(task and task["due_date"] == want)

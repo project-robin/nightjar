@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import pytest
 
-from crm_hygiene.audit import AuditedCRM, rollback, start_run
-from crm_hygiene.db import one, table_fingerprint
-from crm_hygiene.hygiene.nightly import run_nightly
+from nightjar.audit import AuditedCRM, rollback, start_run
+from nightjar.db import one, table_fingerprint
+from nightjar.hygiene.nightly import run_nightly
 
 
 def _contact(crm, **kw):
@@ -101,7 +101,7 @@ def test_rollback_dry_run_changes_nothing(seeded, crm):
 
 
 def test_failed_local_run_leaves_crm_untouched(seeded, crm, monkeypatch):
-    from crm_hygiene.hygiene import nightly
+    from nightjar.hygiene import nightly
 
     before = table_fingerprint(seeded, "crm_contacts")
     monkeypatch.setattr(nightly, "step_l2a", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("boom")))

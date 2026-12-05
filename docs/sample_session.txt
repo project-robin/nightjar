@@ -11,7 +11,7 @@ health score      44.3
 3791 field changes planned; nothing was written
 
 model: drex · 16.21s
-dry run: nothing written. Review the plan with `crmops audit nightly-20261203T123717-b92761`.
+dry run: nothing written. Review the plan with `nightjar audit nightly-20261203T123717-b92761`.
 
 Nightly CRM hygiene · run nightly-20261203T123734-61c8e3
 Health score 44.3 → 97.9
@@ -20,7 +20,7 @@ Health score 44.3 → 97.9
 • Normalized 881 contacts (1571 fields)
 • Mapped 742 personas (37 by model, 5 left unmapped)
 • Attached 227 orphaned contacts to accounts
-3796 field changes, all reversible: crmops rollback nightly-20261203T123734-61c8e3
+3796 field changes, all reversible: nightjar rollback nightly-20261203T123734-61c8e3
 
 model: drex · 20.06s
 

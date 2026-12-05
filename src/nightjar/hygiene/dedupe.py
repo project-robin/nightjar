@@ -18,8 +18,8 @@ from typing import Any
 
 from rapidfuzz import fuzz
 
-from crm_hygiene.drex import DrexClient, DrexError, noul
-from crm_hygiene.hygiene.normalize import email_domain, email_identity, is_free_email, root_domain
+from nightjar.drex import DrexClient, DrexError, noul
+from nightjar.hygiene.normalize import email_domain, email_identity, is_free_email, root_domain
 
 NICKNAMES: dict[str, str] = {
     "bob": "robert", "rob": "robert", "bobby": "robert", "robbie": "robert",

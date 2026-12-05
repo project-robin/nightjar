@@ -18,8 +18,8 @@ services:
     entrypoint: ["/bin/sh", "-c"]
     command:
       - |
-        [ -f /data/crm.duckdb ] || uv run --no-dev crmops seed
-        while true; do uv run --no-dev crmops nightly --slack; sleep 86400; done
+        [ -f /data/crm.duckdb ] || uv run --no-dev nightjar seed
+        while true; do uv run --no-dev nightjar nightly --slack; sleep 86400; done
 
 volumes:
   crm_data:

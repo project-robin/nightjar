@@ -23,8 +23,8 @@ from typing import Any
 
 import duckdb
 
-from crm_hygiene.crm.base import CRM, ObjectType
-from crm_hygiene.db import one, rows
+from nightjar.crm.base import CRM, ObjectType
+from nightjar.db import one, rows
 
 # Bookkeeping columns the agent never diffs or restores.
 IGNORED_FIELDS = {"updated_at", "created_at"}

@@ -1,10 +1,10 @@
-# crm-hygiene-reply-ops
+# Nightjar
 
 **A nightly agent that cleans a messy CRM and triages sales replies. Every write it makes can be undone with one command.**
 
 > 🎥 _2-minute walkthrough: coming soon_
 
-RevOps teams don't fear a bot that does nothing. They fear a bot that quietly corrupts Salesforce at 3 a.m. So this agent never writes to the CRM directly. Each change goes through an audit layer that logs the old and new value of every field *before* the write. `crmops rollback <run_id>` then restores the CRM exactly, and it refuses to overwrite anything a human has edited since the run.
+RevOps teams don't fear a bot that does nothing. They fear a bot that quietly corrupts Salesforce at 3 a.m. So this agent never writes to the CRM directly. Each change goes through an audit layer that logs the old and new value of every field *before* the write. `nightjar rollback <run_id>` then restores the CRM exactly, and it refuses to overwrite anything a human has edited since the run.
 
 ## Results
 
@@ -35,7 +35,7 @@ The single reply miss: *"Wrong person, sorry. I'm in finance. Not sure who handl
 
 ## What it does
 
-**Nightly hygiene** (`crmops nightly`), run in this order so each step sees cleaner data:
+**Nightly hygiene** (`nightjar nightly`), run in this order so each step sees cleaner data:
 
 1. **Normalize**: e-mail case/whitespace, phones to E.164, names (`mcDONALD` → `McDonald`), states (`Calif.` → `CA`), countries, account domains. Phones are only rewritten when the reading is unambiguous. A US-format number on a German contact is left alone, not turned into `+49…`.
 2. **Persona + seniority**: regex rules cover most titles. Titles they can't place (*"Revenue Wizard"*, *"Pipeline Plumber"*) go to the model in batches, with a `none` option for junk like `asdf`.
@@ -88,7 +88,7 @@ flowchart LR
     N1 & N2 & N3 & N4 & N5 --> AUD
     AUD["AuditedCRM<br/>write-ahead, field-level"] --> LOG[(crm_audit_log)]
     AUD --> CRM{{"CRM adapter<br/>DuckDB sandbox · HubSpot"}}
-    LOG --> RB["crmops rollback &lt;run_id&gt;<br/>reverse order · conflict-safe"]
+    LOG --> RB["nightjar rollback &lt;run_id&gt;<br/>reverse order · conflict-safe"]
     RB --> CRM
     ROUTE -- hot reply --> SLACK[Slack alert]
     N5 --> DIG[Slack digest]
@@ -97,16 +97,16 @@ flowchart LR
 ## The audit log and rollback
 
 ```
-$ crmops nightly --dry-run          # plan only; nothing is written
-$ crmops nightly                    # 3,796 field changes, run nightly-20261203T123734-61c8e3
-$ crmops audit nightly-…-61c8e3     # every change: object, field, old → new, reason
-$ crmops rollback nightly-…-61c8e3 --dry-run
+$ nightjar nightly --dry-run          # plan only; nothing is written
+$ nightjar nightly                    # 3,796 field changes, run nightly-20261203T123734-61c8e3
+$ nightjar audit nightly-…-61c8e3     # every change: object, field, old → new, reason
+$ nightjar rollback nightly-…-61c8e3 --dry-run
 would restore 3796 fields, would remove 0 created records, 0 already reverted, 0 conflicts
-$ crmops rollback nightly-…-61c8e3
+$ nightjar rollback nightly-…-61c8e3
 restored 3796 fields, removed 0 created records, 0 already reverted, 0 conflicts
 ```
 
-How it works ([`src/crm_hygiene/audit.py`](src/crm_hygiene/audit.py)):
+How it works ([`src/nightjar/audit.py`](src/nightjar/audit.py)):
 
 - **Write-ahead**: the audit row (old value, new value, reason, and a full snapshot of the record the first time the run touches it) is written *before* the CRM call.
 - **Reverse order**: if one run changed a field twice, the field returns to its original value, not the intermediate one.
@@ -122,9 +122,9 @@ uv sync
 cp .env.example .env          # optional: model key, HubSpot, Slack. Everything runs without them.
 make seed                     # 1,000 messy records into data/crm.duckdb
 make dry-run                  # what would change
-uv run crmops nightly         # clean it
-uv run crmops reply --file examples/smartlead_ooo_referral.json
-uv run crmops runs
+uv run nightjar nightly         # clean it
+uv run nightjar reply --file examples/smartlead_ooo_referral.json
+uv run nightjar runs
 make test                     # 56 tests
 make eval                     # evals from the replay cache, no key needed
 make serve                    # webhook API on :8020
@@ -134,13 +134,13 @@ Without a model key, the agent uses rules only: personas from regexes, gray-zone
 
 | Command | |
 |---|---|
-| `crmops seed` | seed the sandbox (faults: fuzzy dupes, nicknames, typos, personal vs work email, orphans on subdomains, odd titles, mixed phone/state formats) |
-| `crmops nightly [--dry-run] [--no-model] [--slack]` | run hygiene |
-| `crmops runs` / `crmops audit <run_id>` | history and field-level trail |
-| `crmops rollback <run_id> [--dry-run] [--force]` | undo a run |
-| `crmops reply --file payload.json` | process one reply |
-| `crmops review` | gray-zone duplicate pairs waiting for a human |
-| `crmops hubspot check\|setup` | check access / create the `crmops_*` properties |
+| `nightjar seed` | seed the sandbox (faults: fuzzy dupes, nicknames, typos, personal vs work email, orphans on subdomains, odd titles, mixed phone/state formats) |
+| `nightjar nightly [--dry-run] [--no-model] [--slack]` | run hygiene |
+| `nightjar runs` / `nightjar audit <run_id>` | history and field-level trail |
+| `nightjar rollback <run_id> [--dry-run] [--force]` | undo a run |
+| `nightjar reply --file payload.json` | process one reply |
+| `nightjar review` | gray-zone duplicate pairs waiting for a human |
+| `nightjar hubspot check\|setup` | check access / create the `nightjar_*` properties |
 
 API: `POST /webhooks/reply/{source}`, `GET /health`, `GET /runs`, `GET /runs/{id}/audit`, `POST /runs/{id}/rollback?dry_run=true`.
 
@@ -155,14 +155,14 @@ API: `POST /webhooks/reply/{source}`, `GET /health`, `GET /runs`, `GET /runs/{id
 
 ## Honest limits
 
-- The 1,000 records are synthetic, made by [`src/crm_hygiene/seed.py`](src/crm_hygiene/seed.py) with known faults. Real orgs have stranger ones.
+- The 1,000 records are synthetic, made by [`src/nightjar/seed.py`](src/nightjar/seed.py) with known faults. Real orgs have stranger ones.
 - The 45 replies were hand-written for this repo. That is enough to catch regressions, but too few to claim 97.8% in the wild.
-- The HubSpot adapter's read path has been run against a live developer portal. Its write path is covered by mocked tests only (the available key was read-only). A Salesforce adapter is not built yet; it plugs into the same 6-method `CRM` protocol in [`src/crm_hygiene/crm/base.py`](src/crm_hygiene/crm/base.py).
+- The HubSpot adapter's read path has been run against a live developer portal. Its write path is covered by mocked tests only (the available key was read-only). A Salesforce adapter is not built yet; it plugs into the same 6-method `CRM` protocol in [`src/nightjar/crm/base.py`](src/nightjar/crm/base.py).
 
 ## Layout
 
 ```
-src/crm_hygiene/
+src/nightjar/
   audit.py            write-ahead audit log + rollback
   crm/                CRM protocol, DuckDB sandbox, HubSpot adapter
   hygiene/            normalize, persona, dedupe, nightly orchestration

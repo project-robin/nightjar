@@ -9,13 +9,13 @@ scope: repo
 status: active
 src: agent
 touches:
-  - src/crm_hygiene/replies/router.py
+  - src/nightjar/replies/router.py
   - Dockerfile
   - Makefile
   - README.md
   - architecture.mmd
-  - deploy/crmops-nightly.service
-  - deploy/crmops-nightly.timer
+  - deploy/nightjar-nightly.service
+  - deploy/nightjar-nightly.timer
   - docker-compose.yml
   - docs/eval_report.md
   - docs/eval_results.json
@@ -29,7 +29,7 @@ touches:
 - Feeding gray-zone duplicate pairs to the model straight from a Python set: set order changes between processes (hash randomization), so batches changed shape and replay missed the cache (3781 vs 3796 changes). Pairs are now sorted before batching.
 
 ## Watch out
-- The HubSpot Developer PAK in .env only has read scopes (contacts/companies read). Writes return 403. Live writes need a Private App token with crm.objects.contacts.write, crm.objects.companies.write and crm.schemas.contacts.write. `crmops hubspot check` shows this.
+- The HubSpot Developer PAK in .env only has read scopes (contacts/companies read). Writes return 403. Live writes need a Private App token with crm.objects.contacts.write, crm.objects.companies.write and crm.schemas.contacts.write. `nightjar hubspot check` shows this.
 - The .env has Slack app-config tokens only; SLACK_BOT_TOKEN and SLACK_CHANNEL_ID are empty, so Slack posting is a silent no-op until those are filled.
 
-In the code: src/crm_hygiene/hygiene/dedupe.py (sorted(candidate_pairs)), src/crm_hygiene/hygiene/normalize.py (normalize_phone), evals/run_evals.py (make_drex), src/crm_hygiene/crm/hubspot.py
+In the code: src/nightjar/hygiene/dedupe.py (sorted(candidate_pairs)), src/nightjar/hygiene/normalize.py (normalize_phone), evals/run_evals.py (make_drex), src/nightjar/crm/hubspot.py

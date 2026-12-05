@@ -4,12 +4,12 @@ from datetime import date, datetime
 
 import pytest
 
-from crm_hygiene.audit import rollback
-from crm_hygiene.db import one, rows
-from crm_hygiene.replies.candidates import find_dates, find_emails, find_names, next_business_day, resolve_date
-from crm_hygiene.replies.classify import classify_with_drex, classify_with_rules
-from crm_hygiene.replies.router import process_reply
-from crm_hygiene.replies.webhooks import InboundReply, normalize_payload
+from nightjar.audit import rollback
+from nightjar.db import one, rows
+from nightjar.replies.candidates import find_dates, find_emails, find_names, next_business_day, resolve_date
+from nightjar.replies.classify import classify_with_drex, classify_with_rules
+from nightjar.replies.router import process_reply
+from nightjar.replies.webhooks import InboundReply, normalize_payload
 from tests.conftest import FakeDrex
 
 THU = datetime(2026, 12, 3, 10)

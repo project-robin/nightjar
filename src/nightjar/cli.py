@@ -1,16 +1,16 @@
-"""crmops: command line for the hygiene agent.
+"""nightjar: command line for the hygiene agent.
 
-    crmops seed                       # 1,000 messy records into the DuckDB CRM sandbox
-    crmops health                     # current CRM health score
-    crmops nightly --dry-run          # plan only: what would change, nothing written
-    crmops nightly                    # run it (every write audited)
-    crmops runs                       # recent runs
-    crmops audit <run_id>             # field-level changes of a run
-    crmops rollback <run_id> --dry-run
-    crmops rollback <run_id>          # undo a run; conflicts are reported, not clobbered
-    crmops reply --from a@b.com --text "Out until Dec 18, ask sarah@b.com"
-    crmops review                     # gray-zone duplicate pairs waiting for a human
-    crmops serve                      # webhook API on :8020
+    nightjar seed                       # 1,000 messy records into the DuckDB CRM sandbox
+    nightjar health                     # current CRM health score
+    nightjar nightly --dry-run          # plan only: what would change, nothing written
+    nightjar nightly                    # run it (every write audited)
+    nightjar runs                       # recent runs
+    nightjar audit <run_id>             # field-level changes of a run
+    nightjar rollback <run_id> --dry-run
+    nightjar rollback <run_id>          # undo a run; conflicts are reported, not clobbered
+    nightjar reply --from a@b.com --text "Out until Dec 18, ask sarah@b.com"
+    nightjar review                     # gray-zone duplicate pairs waiting for a human
+    nightjar serve                      # webhook API on :8020
 """
 
 from __future__ import annotations
@@ -21,19 +21,19 @@ import sys
 from datetime import UTC, datetime
 from typing import Any
 
-from crm_hygiene import slack
-from crm_hygiene.audit import rollback
-from crm_hygiene.config import get_settings
-from crm_hygiene.crm.base import CRM
-from crm_hygiene.crm.local import LocalCRM
-from crm_hygiene.db import connect, rows
-from crm_hygiene.drex import DrexClient
+from nightjar import slack
+from nightjar.audit import rollback
+from nightjar.config import get_settings
+from nightjar.crm.base import CRM
+from nightjar.crm.local import LocalCRM
+from nightjar.db import connect, rows
+from nightjar.drex import DrexClient
 
 
 def get_crm(con) -> CRM:
     s = get_settings()
     if s.crm_provider == "hubspot":
-        from crm_hygiene.crm.hubspot import HubSpotCRM
+        from nightjar.crm.hubspot import HubSpotCRM
 
         return HubSpotCRM(s)
     return LocalCRM(con)
@@ -65,7 +65,7 @@ def _print_health(h: dict[str, Any]) -> None:
 
 
 def cmd_seed(args) -> None:
-    from crm_hygiene.seed import seed
+    from nightjar.seed import seed
 
     con = connect()
     print(json.dumps(seed(con, seed=args.seed, n_records=args.records)))
@@ -78,7 +78,7 @@ def cmd_health(args) -> None:
 
 
 def cmd_nightly(args) -> None:
-    from crm_hygiene.hygiene.nightly import run_nightly
+    from nightjar.hygiene.nightly import run_nightly
 
     con = connect()
     crm = get_crm(con)
@@ -90,7 +90,7 @@ def cmd_nightly(args) -> None:
         print(slack.digest_text(summary).replace("*", "").replace("`", ""))
         print(f"\nmodel: {'drex' if drex else 'off (rules only)'} · {summary['duration_s']}s")
         if args.dry_run:
-            print(f"dry run: nothing written. Review the plan with `crmops audit {summary['run_id']}`.")
+            print(f"dry run: nothing written. Review the plan with `nightjar audit {summary['run_id']}`.")
     if args.slack and not args.dry_run:
         print("slack:", "sent" if slack.post(slack.digest_text(summary)) else "not sent (unconfigured or failed)")
 
@@ -128,8 +128,8 @@ def cmd_rollback(args) -> None:
 
 
 def cmd_reply(args) -> None:
-    from crm_hygiene.replies.router import process_reply
-    from crm_hygiene.replies.webhooks import normalize_payload
+    from nightjar.replies.router import process_reply
+    from nightjar.replies.webhooks import normalize_payload
 
     if args.file:
         payload = json.loads(open(args.file).read())
@@ -153,7 +153,7 @@ def cmd_review(args) -> None:
 
 
 def cmd_hubspot(args) -> None:
-    from crm_hygiene.crm.hubspot import HubSpotCRM
+    from nightjar.crm.hubspot import HubSpotCRM
 
     hs = HubSpotCRM(get_settings())
     if args.action == "check":
@@ -168,11 +168,11 @@ def cmd_hubspot(args) -> None:
 def cmd_serve(args) -> None:
     import uvicorn
 
-    uvicorn.run("crm_hygiene.api:app", host=args.host, port=args.port, reload=False)
+    uvicorn.run("nightjar.api:app", host=args.host, port=args.port, reload=False)
 
 
 def main(argv: list[str] | None = None) -> None:
-    ap = argparse.ArgumentParser(prog="crmops", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(prog="nightjar", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("seed", help="seed the sandbox with messy records")
@@ -216,7 +216,7 @@ def main(argv: list[str] | None = None) -> None:
 
     sub.add_parser("review", help="duplicate pairs waiting for a human").set_defaults(fn=cmd_review)
 
-    p = sub.add_parser("hubspot", help="check HubSpot access or create the crmops properties")
+    p = sub.add_parser("hubspot", help="check HubSpot access or create the nightjar properties")
     p.add_argument("action", choices=["check", "setup"])
     p.set_defaults(fn=cmd_hubspot)
 

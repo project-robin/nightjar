@@ -12,7 +12,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from crm_hygiene.drex import NONE_OPTION, DrexClient, DrexError, choice
+from nightjar.drex import NONE_OPTION, DrexClient, DrexError, choice
 
 PERSONAS: dict[str, str] = {
     "executive": "Founder, CEO, President, COO, General Manager or owner running the whole business",

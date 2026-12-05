@@ -6,8 +6,8 @@ from datetime import date
 import httpx
 from fastapi.testclient import TestClient
 
-from crm_hygiene.config import Settings
-from crm_hygiene.crm.hubspot import HubSpotCRM
+from nightjar.config import Settings
+from nightjar.crm.hubspot import HubSpotCRM
 
 
 def _hs(handler) -> HubSpotCRM:
@@ -26,7 +26,7 @@ def test_hubspot_update_maps_fields_to_properties():
     method, path, body = seen[0]
     assert (method, path) == ("PATCH", "/crm/v3/objects/contacts/1")
     assert body["properties"] == {"jobtitle": "CTO", "lifecyclestage": "salesqualifiedlead",
-                                  "crmops_do_not_contact": "true", "crmops_merged_into": ""}
+                                  "nightjar_do_not_contact": "true", "nightjar_merged_into": ""}
     assert seen[0] and all(r[0] != "POST" or "merge" not in r[1] for r in seen)  # never the native merge
 
 
@@ -48,7 +48,7 @@ def test_hubspot_task_create_associates_contact_and_maps_status():
 def test_hubspot_get_round_trips_values():
     def handler(req):
         return httpx.Response(200, json={"id": "5", "properties": {
-            "firstname": "Ada", "lifecyclestage": "marketingqualifiedlead", "crmops_do_not_contact": "false"},
+            "firstname": "Ada", "lifecyclestage": "marketingqualifiedlead", "nightjar_do_not_contact": "false"},
             "associations": {"companies": {"results": [{"id": "c9"}]}}})
 
     rec = _hs(handler).get("contact", "5")
@@ -72,7 +72,7 @@ def test_api_webhook_health_and_rollback(tmp_path, monkeypatch):
     monkeypatch.setenv("DUCKDB_PATH", str(tmp_path / "t.duckdb"))
     monkeypatch.setenv("NACE_API_KEY", "")
     monkeypatch.setenv("SLACK_BOT_TOKEN", "")
-    from crm_hygiene import api, config
+    from nightjar import api, config
 
     config.get_settings.cache_clear()
     client = TestClient(api.app)

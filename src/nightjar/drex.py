@@ -26,7 +26,7 @@ from typing import Any
 
 import httpx
 
-from crm_hygiene.config import Settings, get_settings
+from nightjar.config import Settings, get_settings
 
 log = logging.getLogger(__name__)
 

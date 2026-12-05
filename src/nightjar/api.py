@@ -17,13 +17,13 @@ from typing import Any
 import duckdb
 from fastapi import FastAPI, HTTPException
 
-from crm_hygiene.audit import rollback
-from crm_hygiene.cli import get_crm, get_drex
-from crm_hygiene.db import connect, rows
-from crm_hygiene.replies.router import process_reply
-from crm_hygiene.replies.webhooks import normalize_payload
+from nightjar.audit import rollback
+from nightjar.cli import get_crm, get_drex
+from nightjar.db import connect, rows
+from nightjar.replies.router import process_reply
+from nightjar.replies.webhooks import normalize_payload
 
-app = FastAPI(title="crm-hygiene-reply-ops", version="0.1.0")
+app = FastAPI(title="nightjar", version="0.1.0")
 _lock = threading.Lock()
 
 
